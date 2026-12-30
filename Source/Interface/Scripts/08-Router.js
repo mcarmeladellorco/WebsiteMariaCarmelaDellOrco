@@ -111,7 +111,7 @@ function show(r){
     v.innerHTML=renderProject(p);trDom(v);v.hidden=false;curId=p.id;stepAct=-1;G=null;splitTitles(v);fillify(v);rollify(v);
     title=p.name+" — Maria Carmela Dell'Orco";
   }
-  cur=r.view;curKey=r.key;document.title=title;seo(r,r.view==='proj'?byId[r.id]:null);pathify(document.body);
+  cur=r.view;curKey=r.key;document.title=title;seo(r,r.view==='proj'?byId[r.id]:null);trackPage();pathify(document.body);
   var hm={home:'#home',list:'#lavori',about:'#chi-sono',contact:'#contatti'};
   $$('.hr nav a').forEach(function(a){if(hm[r.view]&&(a.dataset.h||a.getAttribute('href'))===hm[r.view])a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   rollify($('#v-'+(r.view==='proj'?'proj':r.view)));
@@ -142,7 +142,7 @@ function go(r,first){
   }
   if(first){show(r);enter();return}
   if(r.key===curKey){if(r.view==='home')window.scrollTo({top:0,behavior:RM?'auto':'smooth'});return}
-  if(r.view==='list'&&cur==='list'){curKey=r.key;applyFilter(r.cat,true);return}
+  if(r.view==='list'&&cur==='list'){curKey=r.key;applyFilter(r.cat,true);trackPage();return}
   transition(r);
 }
 function onRoute(first){

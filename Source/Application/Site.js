@@ -1,6 +1,9 @@
 export const Site = "https://mariacarmeladellorco.it";
 export const Name = "Maria Carmela Dell'Orco";
 
+/** Google Analytics 4 measurement ID; the script loads in the browser only after the visitor accepts. */
+export const AnalyticsId = "G-NLDJKXLL6G";
+
 export const Categories = [
 	{ id: "brand", short: "Brand identity e packaging" },
 	{ id: "uxui", short: "UX/UI" },

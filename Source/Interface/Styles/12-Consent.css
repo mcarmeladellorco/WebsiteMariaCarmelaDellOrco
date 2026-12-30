@@ -1,0 +1,17 @@
+/* ---- Banner statistiche, piccolo e discreto ---- */
+.consent{position:fixed;z-index:96;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));padding:12px 14px 4px;border-radius:16px;background:var(--bg);color:var(--fg);border:1px solid rgba(34,34,34,.22);box-shadow:0 14px 36px -14px rgba(0,0,0,.45);opacity:0;transform:translateY(10px);transition:opacity .4s var(--out),transform .4s var(--out)}
+.consent.on{opacity:1;transform:none}
+.consent p{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.4;opacity:.85}
+.consent p svg{flex:none;margin-top:1px;color:var(--acc-t)}
+.consent div{display:flex;justify-content:flex-end;gap:8px;margin-top:2px}
+.consent button{min-height:40px;min-width:76px;padding:0 10px;background:none;border:0;color:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
+.consent button:hover{color:var(--acc-t)}
+@media(min-width:640px){.consent{right:auto;width:min(352px,calc(100% - 40px));left:max(20px,env(safe-area-inset-left));bottom:max(20px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.consent{transition:none;transform:none}}
+/* ---- Cookie nel footer: riapre la scelta ---- */
+.ftr-m{display:inline-flex;align-items:center;gap:16px}
+.consent-trigger{position:relative;display:inline-flex;align-items:center;padding:0;background:none;border:0;color:inherit;cursor:pointer}
+.consent-trigger svg{transition:transform .3s var(--out)}
+.consent-trigger:hover svg{transform:rotate(-18deg) scale(1.12)}
+.consent-tip{position:absolute;left:-6px;bottom:calc(100% + 6px);transform:translateY(4px);padding:5px 10px;border-radius:8px;background:var(--bg);color:var(--fg);border:1px solid rgba(34,34,34,.22);white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s,transform .2s}
+.consent-trigger:hover .consent-tip,.consent-trigger:focus-visible .consent-tip{opacity:1;transform:none}

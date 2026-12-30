@@ -33,6 +33,7 @@ for (const language of ["it", "en"]) {
 		];
 		for (const [pattern, label] of required) if (!pattern.test(html)) failures.push(`${path}: ${label} missing`);
 		if (/(src|href)="(img|tiles|fonts)\//.test(html)) failures.push(`${path}: relative asset path`);
+		if (/googletagmanager|google-analytics/i.test(html)) failures.push(`${path}: loads Google before consent`);
 	}
 }
 

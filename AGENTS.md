@@ -36,6 +36,7 @@ Personal portfolio website of Maria Carmela Dell'Orco, published at https://mari
 - `Source/Interface/Styles`: the stylesheet, split in numbered parts imported by `Site.css`.
 - `Source/Resources/Content`: `Projects/NN-<id>.json` (one file per project, the number is the display order), `Translations.json` (English text keyed by the exact Italian text), `SmallTiles.json`.
 - `Source/Resources/Public`: files copied as they are to the site root (`img`, `tiles`, `fonts`, `favicon.svg`, `robots.txt`, `CNAME`, `.nojekyll`). Always reference them with an absolute path such as `/img/photo.jpg`, because pages live at different depths.
+- Analytics: `AnalyticsId` in `Source/Application/Site.js`; the browser part is `Scripts/21-Analytics.js` (consent banner, Google Analytics loaded only after consent, one page view per page change through `trackPage`). Keep the privacy notice in `Scripts/20-Call-To-Action.js` aligned with what is collected.
 - `Source/pages`: Astro routes. Italian at the root, English under `en/`; `sitemap.xml.js` lists every page with its language alternates.
 - `Tools`: build helpers and `Verify.mjs`, which checks the built pages.
 

@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.2.0
+
+### Features
+
+- Added Google Analytics 4 to see where visits come from and which pages are viewed. It stays off until the visitor accepts: before that, nothing is loaded from Google and no cookie is set.
+- A small banner asks for the choice with one short line and two equal buttons, Decline and Accept, in Italian and English. The choice is remembered for six months.
+- A cookie icon in the footer reopens the choice at any time; declining after accepting stops the measurement and removes the Google cookies.
+- Every page change inside the site, including the back button, is counted as one page view with its own address and title. Google advertising features are not used.
+- The privacy notice now describes the analytics, the cookies and the retention.
+
+### Resources
+
+- The measurement ID lives in `Source/Application/Site.js`, and `npm run check:build` now verifies that no built page loads Google before consent.
+
+### Known issues
+
+- In Google Analytics, the enhanced measurement option "Page changes based on browser history events" must be switched off, otherwise every page change is counted twice.
+- Legal data for the privacy notice (VAT number or address of the data controller) is still to be added.
+
 ## 2.1.0
 
 ### Features
