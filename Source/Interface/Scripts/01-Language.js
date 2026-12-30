@@ -5,7 +5,7 @@ var SITE=((($('meta[name="mcdo-site"]')||{}).content)||'').replace(/\/$/,'');
 if(PATHMODE)LANG=/^\/en(\/|$)/.test(location.pathname)?'en':'it';
 else try{var sl=localStorage.getItem('mcdo-lang');if(sl==='it'||sl==='en')LANG=sl;else if(!/^it/i.test(navigator.language||'it'))LANG='en'}catch(e){}
 function T(it,en){return LANG==='en'?en:it}
-var SLUG={it:{about:'chi-sono',list:'lavori',contact:'contatti',proj:'progetti'},en:{about:'about',list:'work',contact:'contact',proj:'projects'}};
+var SLUG={it:{about:'chi-sono',list:'lavori',contact:'contatti'},en:{about:'about',list:'work',contact:'contact'}};
 function toPath(h,lg){
   lg=lg||LANG;var pre=lg==='en'?'/en':'',S=SLUG[lg],m;
   if(!h||h==='home')return pre+'/';
@@ -14,7 +14,7 @@ function toPath(h,lg){
   if(h==='contatti')return pre+'/'+S.contact+'/';
   if(h==='lavori')return pre+'/'+S.list+'/';
   if((m=h.match(/^lavori-([a-z]+)$/)))return pre+'/'+S.list+'/'+m[1]+'/';
-  if((m=h.match(/^progetto-([a-z0-9-]+)$/)))return pre+'/'+S.proj+'/'+m[1]+'/';
+  if((m=h.match(/^progetto-([a-z0-9-]+)$/)))return pre+'/'+S.list+'/'+m[1]+'/';
   return pre+'/';
 }
 function curH(){
@@ -23,8 +23,7 @@ function curH(){
   var sg=q.split('/').filter(Boolean),a=sg[0],b=sg[1];
   if(a==='chi-sono'||a==='about')return 'chi-sono';
   if(a==='contatti'||a==='contact')return 'contatti';
-  if(a==='lavori'||a==='work')return b?'lavori-'+b:'lavori';
-  if(a==='progetti'||a==='projects')return b?'progetto-'+b:'lavori';
+  if(a==='lavori'||a==='work')return !b?'lavori':/^(brand|uxui|social)$/.test(b)?'lavori-'+b:'progetto-'+b;
   return 'home';
 }
 function L(s){return LANG==='en'&&Object.prototype.hasOwnProperty.call(D,s)?D[s]:s}

@@ -41,8 +41,8 @@ Personal portfolio website of Maria Carmela Dell'Orco, published at https://mari
 
 ## Addresses
 
-- Italian: `/`, `/chi-sono/`, `/contatti/`, `/lavori/`, `/lavori/<category>/`, `/progetti/<id>/`.
-- English: `/en/`, `/en/about/`, `/en/contact/`, `/en/work/`, `/en/work/<category>/`, `/en/projects/<id>/`.
+- Italian: `/`, `/chi-sono/`, `/contatti/`, `/lavori/`, `/lavori/<category>/`, `/lavori/<id>/`.
+- English: `/en/`, `/en/about/`, `/en/contact/`, `/en/work/`, `/en/work/<category>/`, `/en/work/<id>/`.
 - Keep `Source/Application/Site.js` and the router in `Source/Interface/Scripts/08-Router.js` in agreement when an address changes, and keep `Seo.js` and the `seo()` function of the router equal: the first writes the tags at build time, the second rewrites them while navigating.
 
 ## SEO rules
