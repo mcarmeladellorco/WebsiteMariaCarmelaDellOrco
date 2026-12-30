@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.1
+
+### Features
+
+- The service rows on the home page no longer change colour or weight when the pointer passes over them or when they are tapped, on any device.
+
 ## 2.3.0
 
 ### Features
