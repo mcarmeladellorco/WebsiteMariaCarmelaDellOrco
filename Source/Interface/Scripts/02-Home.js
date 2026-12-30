@@ -20,7 +20,7 @@ AREAS=trDeep(AREAS);TOOLS=trDeep(TOOLS);
   });
   $('#stack').innerHTML=h;
   $('#svList').innerHTML=AREAS.map(function(a,i){
-    return '<div class="ao" data-r style="--d:'+(i*50)+'ms;--rc:'+a.rc+';--rf:'+a.rf+'"><h3 class="ao-t cond">'+esc(a.t)+'</h3><div class="ao-d"><p>'+esc(a.d)+'</p><div class="tags mono">'+a.k.map(function(k){return '<span>'+esc(k)+'</span>'}).join('')+'</div></div></div>';
+    return '<div class="ao" data-r style="--d:'+(i*50)+'ms"><h3 class="ao-t cond">'+esc(a.t)+'</h3><div class="ao-d"><p>'+esc(a.d)+'</p><div class="tags mono">'+a.k.map(function(k){return '<span>'+esc(k)+'</span>'}).join('')+'</div></div></div>';
   }).join('');
   var jobs=window.CAREER.jobs;
   jobs=trDeep(jobs);
