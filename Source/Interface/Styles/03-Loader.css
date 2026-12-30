@@ -1,0 +1,21 @@
+/* loader: il cerchio che si disegna e atterra nel banner */
+#loader{position:fixed;inset:0;z-index:150;pointer-events:all;overflow:hidden;cursor:progress}
+#loader .ldbg{position:absolute;inset:0;background:var(--bg)}
+#loader .ldbg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:84px 84px;background-position:-1px -1px;opacity:.45}
+#loader .ldr{position:absolute;overflow:visible}
+#loader .ldr circle{fill:none;stroke:var(--acc);stroke-width:3}
+#loader .ldd{position:absolute;left:0;top:0;border-radius:50%;background:var(--ce2);overflow:hidden;will-change:transform}
+#loader .ldd img{position:absolute;width:130%;height:auto;max-width:none;left:-18%;top:16%;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(120deg,#000 40%,transparent 60%);mask-image:linear-gradient(120deg,#000 40%,transparent 60%);-webkit-mask-size:250% 250%;mask-size:250% 250%;-webkit-mask-position:100% 100%;mask-position:100% 100%}
+#loader .ldd img.go{animation:ldsw 800ms cubic-bezier(.5,0,.3,1) forwards}
+@keyframes ldsw{to{-webkit-mask-position:0 0;mask-position:0 0}}
+
+.js [data-r]{opacity:0;transform:translateY(34px);transition:opacity .9s var(--out),transform .9s var(--out);transition-delay:var(--d,0ms)}
+.js [data-r].in{opacity:1;transform:none}
+
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border-radius:999px;background:var(--fg);color:var(--bg);font-weight:600;transition:transform .4s var(--out),background .3s,color .3s;will-change:transform}
+.btn.acc{background:var(--acc);color:#222222}
+.btn.ghost{background:none;color:inherit;border:1px solid currentColor}
+.btn i{font-style:normal;transition:transform .4s var(--out)}
+.btn:hover i{transform:translateX(5px)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid currentColor;border-radius:999px;padding:5px 13px;opacity:.78}

@@ -1,0 +1,12 @@
+---
+import Page from "../../Interface/Layouts/Page.astro";
+import { Categories } from "../../Application/Site.js";
+
+export function getStaticPaths() {
+	return Categories.map((category) => ({ params: { category: category.id } }));
+}
+
+const { category } = Astro.params;
+---
+
+<Page language="it" view="list" category={category} />

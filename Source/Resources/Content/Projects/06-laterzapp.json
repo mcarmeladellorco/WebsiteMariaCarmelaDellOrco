@@ -1,0 +1,185 @@
+{
+	"id": "laterzapp",
+	"name": "LaterzApp",
+	"cats": [
+		"uxui"
+	],
+	"kind": "App & AR experience",
+	"sector": "Valorizzazione culturale · Comune di Laterza",
+	"scope": [
+		"Interaction design",
+		"Realtà aumentata"
+	],
+	"team": true,
+	"cover": {
+		"src": "img/laterzapp.jpg",
+		"w": 1700,
+		"h": 1695,
+		"alt": "Schermate dell'app LaterzApp con realtà aumentata, storyboard e wireframe"
+	},
+	"lead": "Un'app che unisce navigazione, gioco e realtà aumentata per scoprire un territorio.",
+	"year": "2015",
+	"pc": "#1F5C99",
+	"fg": "#FFFFFF",
+	"palette": [
+		"#0A3658",
+		"#1F5C99",
+		"#B6ACA7",
+		"#E9E8E7"
+	],
+	"shots": [
+		{
+			"src": "tiles/laterzapp-1.webp",
+			"w": 1400,
+			"h": 1399,
+			"alt": "Mockup dell'app LaterzApp su smartphone"
+		},
+		{
+			"src": "tiles/laterzapp-2.webp",
+			"w": 436,
+			"h": 769,
+			"alt": "Schermata Location con il menu delle azioni"
+		},
+		{
+			"src": "tiles/laterzapp-3.webp",
+			"w": 434,
+			"h": 770,
+			"alt": "Schermata Destination con mappa e percorso"
+		},
+		{
+			"src": "tiles/laterzapp-4.webp",
+			"w": 436,
+			"h": 766,
+			"alt": "Vista in realtà aumentata di una strada"
+		},
+		{
+			"src": "tiles/laterzapp-5.webp",
+			"w": 434,
+			"h": 768,
+			"alt": "Schermata di arrivo alla Fontana dei Mascheroni"
+		},
+		{
+			"src": "tiles/laterzapp-6.webp",
+			"w": 731,
+			"h": 883,
+			"alt": "Storyboard e wireframe a mano"
+		},
+		{
+			"src": "tiles/laterzapp-7.webp",
+			"w": 621,
+			"h": 795,
+			"alt": "Smartphone in mano con la schermata iniziale di LaterzApp"
+		},
+		{
+			"src": "tiles/laterzapp-8.webp",
+			"w": 435,
+			"h": 767,
+			"alt": "Vista AR con un volto scolpito nella pietra"
+		},
+		{
+			"src": "tiles/laterzapp-9.webp",
+			"w": 436,
+			"h": 770,
+			"alt": "Schermata Info con luoghi, prodotti e musei"
+		}
+	],
+	"stage": [
+		{
+			"s": 0
+		},
+		{
+			"s": 1
+		},
+		{
+			"s": 5,
+			"fy": 8
+		}
+	],
+	"intro": [
+		"LaterzApp è un progetto di interaction design sviluppato in team durante il percorso universitario, nel 2015, per la valorizzazione culturale e naturale del Comune di Laterza.",
+		"L'app unisce navigazione, gioco ed esplorazione in un'esperienza di realtà aumentata che guida l'utente alla scoperta della storia, dell'ambiente e dei luoghi di interesse del territorio."
+	],
+	"steps": [
+		{
+			"s": 5,
+			"t": "Analisi e storyboard",
+			"d": "Prima delle schermate, le storie: storyboard disegnati a mano per capire chi esplora, dove, con quali gesti e in quali momenti.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 6,
+			"t": "Wireframe e prototipi",
+			"d": "Dai wireframe ai prototipi: struttura essenziale e poche azioni chiare — raggiungi, guarda intorno, gioca, scopri la storia.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 1,
+			"t": "Location",
+			"d": "La schermata di partenza mostra dove sei e cosa puoi fare: un menu di azioni semplici e riconoscibili.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 2,
+			"t": "Destination",
+			"d": "Mappa e percorso verso il luogo d'interesse: la navigazione guida l'utente dentro il territorio.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 3,
+			"t": "Realtà aumentata",
+			"d": "Con «Look around» la strada reale si arricchisce di indicazioni e punti d'interesse: l'AR guida lo sguardo, senza distrarlo.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 4,
+			"t": "L'arrivo",
+			"d": "Alla Fontana dei Mascheroni l'app accoglie l'utente con informazioni, vista intorno e una funzione di gioco.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 7,
+			"t": "Gioco ed esplorazione",
+			"d": "Un volto scolpito nella pietra diventa parte del gioco in realtà aumentata: scoprire un luogo diventa un'esperienza da ricordare.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 8,
+			"t": "Info e territorio",
+			"d": "Una sezione di approfondimento raccoglie luoghi, prodotti e musei, per valorizzare insieme il patrimonio culturale e naturale.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		}
+	],
+	"closing": "Dall'analisi dell'esperienza utente all'interfaccia finale: storyboard, wireframe, prototipi e realtà aumentata.",
+	"role": "Interaction design: storyboard, wireframe e prototipi",
+	"solo": [],
+	"tm": [
+		"UI e UX dell'app"
+	],
+	"wd": [
+		"Dagli storyboard ai wireframe e ai prototipi, fino alle schermate: posizione, percorso, realtà aumentata «Look around» e gioco, per valorizzare il territorio di Laterza."
+	]
+}

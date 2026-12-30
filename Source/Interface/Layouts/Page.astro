@@ -1,0 +1,84 @@
+---
+import "../Styles/Site.css";
+import preamble from "../Components/Preamble.html?raw";
+import header from "../Components/Header.html?raw";
+import home from "../Components/Home.html?raw";
+import about from "../Components/About.html?raw";
+import contact from "../Components/Contact.html?raw";
+import archive from "../Components/Archive.html?raw";
+import footer from "../Components/Footer.html?raw";
+import { loadProjects, loadTranslations } from "../../Application/Content.js";
+import { fallbackHtml } from "../../Application/Fallback.js";
+import { PersonData, pageMeta } from "../../Application/Seo.js";
+import { Name, Site } from "../../Application/Site.js";
+import { translateHtml, translateProject } from "../../Application/Translate.js";
+
+interface Props {
+	language: "it" | "en";
+	view: "home" | "about" | "contact" | "list" | "project";
+	category?: string;
+	id?: string;
+}
+
+const { language, view, category, id } = Astro.props;
+const dictionary = loadTranslations();
+const italianProjects = loadProjects();
+const projects = language === "en" ? italianProjects.map((item) => translateProject(item, dictionary)) : italianProjects;
+const project = id ? projects.find((item) => item.id === id) : undefined;
+const meta = pageMeta(language, view, { category, id, project, projects, dictionary });
+
+// The first line of the preamble is the generic no-script note, replaced by the text of this page.
+const preambleBody = preamble.split("\n").slice(1).join("\n");
+let shell = [preambleBody, header, '<main id="app" tabindex="-1">', home, about, contact, archive, "</main>", footer].join("\n");
+if (language === "en") shell = translateHtml(shell, dictionary);
+const fallback = fallbackHtml(language, view, { category, project, projects });
+
+const fontPreload = "/fonts/archivo-latin-wdth-normal.woff2";
+const earlyScript =
+	"document.documentElement.classList.add('js');try{if(sessionStorage.getItem('mcdo-sw'))document.documentElement.classList.add('sw')}catch(e){}try{var t=localStorage.getItem('mcdo-theme-v3');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}";
+---
+
+<!doctype html>
+<html lang={language} data-theme="light">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title data-seo>{meta.title}</title>
+		<meta data-seo name="description" content={meta.description} />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+		<meta name="theme-color" content="#54A2A8" />
+		<meta name="robots" content="index,follow,max-image-preview:large" />
+		<meta name="author" content={Name} />
+		<meta name="mcdo-routing" content="path" />
+		<meta name="mcdo-site" content={Site} />
+		<link data-seo rel="canonical" href={meta.url} />
+		<link data-seo rel="alternate" hreflang="it" href={meta.alternates.it} />
+		<link data-seo rel="alternate" hreflang="en" href={meta.alternates.en} />
+		<link data-seo rel="alternate" hreflang="x-default" href={meta.alternates.it} />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content={Name} />
+		<meta data-seo property="og:title" content={meta.title} />
+		<meta data-seo property="og:description" content={meta.description} />
+		<meta data-seo property="og:url" content={meta.url} />
+		<meta data-seo property="og:locale" content={meta.locale} />
+		<meta data-seo property="og:image" content={meta.image.url} />
+		<meta property="og:image:width" content={String(meta.image.w)} />
+		<meta property="og:image:height" content={String(meta.image.h)} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta data-seo name="twitter:title" content={meta.title} />
+		<meta data-seo name="twitter:description" content={meta.description} />
+		<meta data-seo name="twitter:image" content={meta.image.url} />
+		<script type="application/ld+json" set:html={JSON.stringify(PersonData)} />
+		<script id="ldDyn" data-seo type="application/ld+json" set:html={JSON.stringify(meta.graph)} />
+		<script is:inline set:html={earlyScript} />
+		<link rel="preload" href={fontPreload} as="font" type="font/woff2" crossorigin />
+	</head>
+	<body>
+		<noscript set:html={fallback} />
+		<Fragment set:html={shell} />
+		<script>
+			import "virtual:mcdo-application";
+		</script>
+	</body>
+</html>

@@ -1,0 +1,183 @@
+{
+	"id": "girovo",
+	"name": "Girovo",
+	"cats": [
+		"brand"
+	],
+	"kind": "Brand identity & packaging",
+	"sector": "Olio extravergine di oliva",
+	"scope": [
+		"Naming",
+		"Logo",
+		"Illustrazione",
+		"Etichette"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/girovo.jpg",
+		"w": 1700,
+		"h": 1868,
+		"alt": "Logo Girovo, bottiglia e box con etichette blu e azzurre"
+	},
+	"lead": "Due soci e un paese in una sola parola: un'identità blu e azzurra per l'olio di Ruvo di Puglia.",
+	"year": "2026",
+	"pc": "#172B47",
+	"fg": "#FFFFFF",
+	"palette": [
+		"#172B47",
+		"#A9D0EF",
+		"#FAF8F4"
+	],
+	"shots": [
+		{
+			"src": "tiles/girovo-1.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Logo Girovo blu inchiostro su fondo neutro chiaro"
+		},
+		{
+			"src": "tiles/girovo-2.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Dettaglio della g: la foglia nell'occhiello"
+		},
+		{
+			"src": "tiles/girovo-3.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Palette Girovo: blu inchiostro, azzurro e neutro chiaro"
+		},
+		{
+			"src": "tiles/girovo-4.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "L'ulivo di Girovo, dalla pittura a mano al segno in un solo colore"
+		},
+		{
+			"src": "tiles/girovo-5.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Etichetta della bottiglia da 250 ml su mockup bianco",
+			"hv": {
+				"src": "tiles/girovo-5b.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Etichetta della bottiglia da 250 ml su mockup bianco (versione blu)"
+			}
+		},
+		{
+			"src": "tiles/girovo-6.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Bottiglia da 250 ml bianca con etichetta azzurra su carta azzurra",
+			"hv": {
+				"src": "tiles/girovo-7.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Bottiglia da 250 ml bianca con etichetta blu"
+			}
+		},
+		{
+			"src": "tiles/girovo-8.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Etichetta della bottiglia da 500 ml",
+			"hv": {
+				"src": "tiles/girovo-9.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Bottiglia da 500 ml in vetro scuro con etichetta blu"
+			}
+		},
+		{
+			"src": "tiles/girovo-10.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Etichetta della latta da 5 L su mockup",
+			"hv": {
+				"src": "tiles/girovo-11.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Latta da 5 L con etichetta blu"
+			}
+		},
+		{
+			"src": "tiles/girovo-12.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Etichetta del box da 3 L su mockup",
+			"hv": {
+				"src": "tiles/girovo-12b.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Etichetta del box da 3 L su mockup (versione blu)"
+			}
+		},
+		{
+			"src": "tiles/girovo-13.webp",
+			"w": 1500,
+			"h": 843,
+			"alt": "Box da 3 L nero con etichetta azzurra",
+			"hv": {
+				"src": "tiles/girovo-14.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Box da 3 L nero con etichetta blu"
+			}
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/girovo-s1.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Bottiglia da 500 ml in vetro scuro con etichetta azzurra"
+			},
+			"fx": 38
+		},
+		{
+			"sh": {
+				"src": "tiles/girovo-s2.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Latta da 5 L con etichetta azzurra su carta azzurra"
+			},
+			"fx": 50
+		},
+		{
+			"sh": {
+				"src": "tiles/girovo-s3.webp",
+				"w": 1500,
+				"h": 843,
+				"alt": "Logo Girovo azzurro su fondo blu inchiostro"
+			},
+			"fx": 50
+		}
+	],
+	"intro": [
+		"Girovo è un progetto di brand identity sviluppato per l'Azienda Agricola Maggialetti di Ruvo di Puglia, produttrice di olio extravergine di oliva. L'ho curato in ogni fase: dal naming al logo, dall'illustrazione alle etichette.",
+		"L'obiettivo era un'identità riconoscibile, capace di raccontare origine e territorio e di estendersi dall'olio a pasta e vino. Il nome unisce Gianrocco, Rocco e Ruvo: Gi · ro · vo, due soci e un paese in una sola parola."
+	],
+	"steps": [],
+	"closing": "Dal nome alle etichette: un'identità che porta Ruvo e i suoi due soci su ogni bottiglia.",
+	"role": "Naming, brand identity e packaging",
+	"solo": [
+		"Naming",
+		"Logo",
+		"Illustrazione",
+		"Etichette e packaging"
+	],
+	"tm": [],
+	"wd": [
+		"Il nome Girovo, da Gianrocco, Rocco e Ruvo: valutato su significato, suono, distintività, estendibilità a pasta e vino e resa nel logo.",
+		"Un lettering morbido e pieno, con la foglia nell'occhiello della g. Blu inchiostro sui fondi chiari, azzurro su quelli scuri.",
+		"L'ulivo, simbolo della terra di Ruvo, in un solo colore: un segno stilizzato che si stampa bene su carta, latta e bottiglia.",
+		"Etichette per le bottiglie da 250 e 500 ml, la latta da 5 L e il box da 3 L, presentate su mockup."
+	],
+	"pv": {
+		"src": "tiles/girovo-ico.webp",
+		"w": 840,
+		"h": 1050
+	}
+}

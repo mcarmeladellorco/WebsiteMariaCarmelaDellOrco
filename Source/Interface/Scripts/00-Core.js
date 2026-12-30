@@ -1,0 +1,10 @@
+'use strict';
+var P=window.PROJECTS||[];
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+var pad2=function(n){return (n<10?'0':'')+n};
+var wait=function(ms){return new Promise(function(r){setTimeout(r,ms)})};
+var EASE='cubic-bezier(.7,0,.2,1)',OUT='cubic-bezier(.16,1,.3,1)';

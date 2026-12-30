@@ -1,0 +1,356 @@
+{
+	"id": "jumboscreen",
+	"name": "Jumboscreen",
+	"cats": [
+		"social"
+	],
+	"kind": "Social media",
+	"sector": "Corporate & video content",
+	"scope": [
+		"Social design",
+		"Video content"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/jumboscreen.jpg",
+		"w": 1700,
+		"h": 1611,
+		"alt": "Post e reel di Jumboscreen su smartphone, con schermi digitali e persone"
+	},
+	"lead": "Meno grafiche statiche, più video e formati dinamici che mostrano il prodotto nel suo contesto.",
+	"ig": "insegnedigitalijumboscreen",
+	"pc": "#CFB4BE",
+	"fg": "#1A1224",
+	"palette": [
+		"#CFB4BE",
+		"#131C29",
+		"#626D88",
+		"#ACBDCD"
+	],
+	"shots": [
+		{
+			"src": "tiles/jumboscreen-1.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 01 · Jumboscreen con Hard Rock Cafe Milano",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-1.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/jumboscreen-1.mp4"
+				}
+			],
+			"copy": [
+				"Jumboscreen nel cuore di Milano con @hardrockmilan 🎸",
+				"Abbiamo installato schermi LCD ad alta luminosità con cui trasmettere video animati e contenuti pubblicitari dinamici ideati e studiati per il target di Hard Rock Cafè.",
+				"Contattaci per una consulenza su misura per la tua azienda.",
+				"#jumboscreen #insegnedigitali #noleggio #business #digitalsignage #digitalscreen #hardrockcafemilan #pubblicita"
+			],
+			"kindLabel": "Reel"
+		},
+		{
+			"src": "tiles/jumboscreen-2.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 02 · Video in trend",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-2.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/jumboscreen-2.mp4"
+				}
+			],
+			"copy": [
+				"In realtà anche per meno 🤫",
+				"#reel #trend #reallife"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-3-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 03 · Il Grinch e le insegne Jumboscreen",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-3-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-3-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-3-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-3-4.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-3-5.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-3-6.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Il Grinch ha un piano per Natale. E tu, ne hai uno per farti notare? 👀",
+				"Tra vetrine addobbate, lucine e promozioni natalizie, passare inosservati è fin troppo facile.",
+				"Con le insegne Jumboscreen, anche la tua attività può rubare la scena.",
+				"#jumboscreen #insegnedigitali #insegneled #digitalsignage"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-4.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 04 · Tre buoni motivi per un'insegna digitale",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-4.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/jumboscreen-4.mp4"
+				}
+			],
+			"copy": [
+				"Pensi davvero che Jumboscreen sia un investimento non adatto a te?",
+				"Noi ti diamo 3 buoni motivi per ripensarci e scegliere di installare un’insegna digitale per promuovere la tua attività 🙌",
+				"Contattaci e richiedi il tuo preventivo!",
+				"#jumboscreen #insegnedigitali #comunicazionevisiva #digitalsignage #digitalscreen"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-5.webp",
+			"w": 960,
+			"h": 1200,
+			"alt": "Post 05 · La visibilità a noleggio",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-5.webp",
+					"w": 960,
+					"h": 1200,
+					"video": "tiles/jumboscreen-5.mp4"
+				}
+			],
+			"copy": [
+				"Per farti notare non devi necessariamente acquistare 👀",
+				"Con Jumboscreen puoi scegliere il noleggio e dare alla tua comunicazione tutta la visibilità che merita, con una soluzione flessibile e una quota mensile all-inclusive.",
+				"La tua attività si fa notare, mentre tu scegli la formula più adatta alle tue esigenze.",
+				"La visibilità? Prendila a noleggio!",
+				"#jumboscreen #noleggioled #insegnedigitali"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-6-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 06 · Black Friday: tutti fanno sconti, ma chi li vede?",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-6-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-6-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-6-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-6-4.webp",
+					"w": 960,
+					"h": 1200,
+					"video": "tiles/jumboscreen-6-4.mp4"
+				},
+				{
+					"src": "tiles/jumboscreen-6-5.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/jumboscreen-6-6.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Tutti fanno sconti. Ma chi li vede? 👀",
+				"Questo Black Friday, fai in modo che le tue offerte non passino inosservate!",
+				"Con le insegne led Jumboscreen, catturi l'attenzione e comunichi le tue promozioni in modo dinamico e immediato.",
+				"Perché le offerte migliori meritano di essere viste!",
+				"📩 Scrivici e dai più visibilità alla tua attività.",
+				"#jumboscreen #blackfriday #insegnedigitali"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-8.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 07 · Il team Jumboscreen",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-8.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/jumboscreen-8.mp4"
+				}
+			],
+			"copy": [
+				"Un brand è forte solo se dietro c'è qualcuno a renderlo tale, ed è così anche per Jumboscreen 😎",
+				"#jumboscreen #insegnedigitali #trend"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-9.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 08 · Ottica Strigo, Polignano a Mare",
+			"slides": [
+				{
+					"src": "tiles/jumboscreen-9.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/jumboscreen-9.mp4"
+				}
+			],
+			"copy": [
+				"Una comunicazione così la noti anche senza mettere gli occhiali 🕶️",
+				"👉🏼Scegli la tua insegna e crea il tuo messaggio pubblicitario personalizzato.",
+				"#jumboscreen"
+			]
+		},
+		{
+			"src": "tiles/jumboscreen-7.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 09 · Che tipo sei? A curva",
+			"copy": [
+				"Non ama gli schemi, ha una personalità ingombrante e le piace stare al centro dell’attenzione. 👀",
+				"No, non stiamo parlando di te, ma della nostra insegna led a curva.",
+				"#jumboscreen #insegnedigitali #insegneled #ledcurvo #digitalsignage"
+			]
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/jumboscreen-h1.webp",
+				"w": 1080,
+				"h": 830,
+				"alt": "Post Black Friday di Jumboscreen con insegna in vetrina"
+			}
+		},
+		{
+			"sh": {
+				"src": "tiles/jumboscreen-3-1.webp",
+				"w": 1080,
+				"h": 1350,
+				"alt": "Post 03 · Il Grinch e le insegne Jumboscreen"
+			}
+		},
+		{
+			"sh": {
+				"src": "tiles/jumboscreen-h3.webp",
+				"w": 1080,
+				"h": 830,
+				"alt": "Post «A curva» di Jumboscreen con insegna led curva"
+			}
+		}
+	],
+	"intro": [
+		"Creazione di contenuti social con un focus prevalente su video e formati dinamici.",
+		"Meno grafiche statiche e più contenuti in trend e informativi, pensati per valorizzare il prodotto, il contesto reale e la chiarezza del messaggio."
+	],
+	"steps": [
+		{
+			"s": 0,
+			"t": "Dallo schermo al racconto",
+			"d": "Stories e reel mostrano gli schermi nei loro contesti reali — locali, vetrine, insegne — per far capire il prodotto vedendolo all'opera.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 1,
+			"t": "Formati in trend",
+			"d": "Copertine e rubriche dal taglio attuale, con titoli forti e colori profondi per i contenuti informativi.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 2,
+			"t": "Il prodotto nel contesto",
+			"d": "Un'insegna digitale su una farmacia: l'esempio concreto vale più di una descrizione.",
+			"fx": 50,
+			"fy": 40,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 3,
+			"t": "Persone e voce",
+			"d": "Volti e interviste portano un tono diretto, in video dinamici che valorizzano il messaggio.",
+			"fx": 50,
+			"fy": 30,
+			"z": 1,
+			"fit": "cover"
+		}
+	],
+	"closing": "Contenuti in trend e informativi, per valorizzare il prodotto nel suo contesto reale.",
+	"role": "Contenuti social e materiale offline, con focus su video e formati dinamici",
+	"solo": [
+		"Materiale offline",
+		"Gestione social e pubblicazione"
+	],
+	"tm": [],
+	"wd": [
+		"Materiali offline coordinati ai contenuti dell'azienda.",
+		"Stories, reel e rubriche con titoli forti e colori profondi, che mostrano gli schermi nei loro contesti reali — locali, vetrine, insegne — con volti e interviste in video dinamici."
+	],
+	"pv": {
+		"src": "tiles/jumboscreen-3-1.webp",
+		"w": 1080,
+		"h": 1350,
+		"alt": "Post 03 · Il Grinch e le insegne Jumboscreen"
+	},
+	"hs": [
+		{
+			"src": "tiles/jumboscreen-6-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 06 · Black Friday: tutti fanno sconti, ma chi li vede?"
+		},
+		{
+			"src": "tiles/jumboscreen-3-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 03 · Il Grinch e le insegne Jumboscreen"
+		},
+		{
+			"src": "tiles/jumboscreen-7.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 09 · Che tipo sei? A curva"
+		}
+	]
+}

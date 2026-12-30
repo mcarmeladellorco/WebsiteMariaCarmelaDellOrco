@@ -1,0 +1,105 @@
+{
+	"id": "blu",
+	"name": "Blu Vigilanza",
+	"cats": [
+		"uxui"
+	],
+	"kind": "Sito web",
+	"sector": "Istituto di vigilanza · Fasano",
+	"scope": [
+		"Sito web"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/blu.jpg",
+		"w": 1700,
+		"h": 894,
+		"alt": "La home del sito BLU Vigilanza con il faro al tramonto"
+	},
+	"lead": "Un sito che racconta la sicurezza come cura, con immagini concettuali e un percorso chiaro dai servizi al contatto.",
+	"web": "https://www.bluvigilanza.it/",
+	"pc": "#004C94",
+	"fg": "#FFFFFF",
+	"palette": [
+		"#004C94",
+		"#1A3E86",
+		"#F1F6F9",
+		"#2D6F78"
+	],
+	"shots": [
+		{
+			"src": "tiles/blu-b1.webp",
+			"w": 1700,
+			"h": 894,
+			"alt": "Il sito BLU Vigilanza: home con il faro e «Il tuo punto fermo nella sicurezza»"
+		},
+		{
+			"src": "tiles/blu-b2.webp",
+			"w": 1700,
+			"h": 895,
+			"alt": "Numeri di BLU Vigilanza e sezione «Chi siamo»: persone vere, tecnologia giusta"
+		},
+		{
+			"src": "tiles/blu-b3.webp",
+			"w": 1700,
+			"h": 873,
+			"alt": "I quattro pilastri: casa, famiglia, affetti e presidio"
+		},
+		{
+			"src": "tiles/blu-b4.webp",
+			"w": 1700,
+			"h": 897,
+			"alt": "La sezione dei servizi: Pronto BLU, Video BLU, Chiama BLU, Valori BLU, Ronda BLU e Presenza BLU"
+		},
+		{
+			"src": "tiles/blu-b5.webp",
+			"w": 1700,
+			"h": 890,
+			"alt": "La mappa della copertura: la Puglia sicura con BLU"
+		},
+		{
+			"src": "tiles/blu-b7.webp",
+			"w": 1700,
+			"h": 892,
+			"alt": "La sezione tecnologie: più protezione a supporto della centrale e delle guardie giurate",
+			"fw": 1
+		}
+	],
+	"stage": [
+		{
+			"s": 0,
+			"fx": 8
+		},
+		{
+			"s": 2,
+			"fx": 0,
+			"fy": 55
+		},
+		{
+			"s": 3,
+			"fx": 100,
+			"fy": 50
+		}
+	],
+	"intro": [
+		"BLU Vigilanza è un istituto di vigilanza di Fasano, attivo nelle province di Brindisi, Bari e Taranto, con servizi di sicurezza su misura per privati e aziende e una centrale operativa sempre attiva.",
+		"Il sito racconta la sicurezza come cura: nell'apertura un faro come simbolo di presidio, poi i numeri dell'istituto, i quattro pilastri con immagini concettuali, i servizi, la copertura sul territorio e le tecnologie a supporto di centrale e guardie giurate."
+	],
+	"closing": "Un sito chiaro e rassicurante, dal presidio sul territorio alla richiesta di un sopralluogo.",
+	"role": "Sito web",
+	"solo": [
+		"Sito web"
+	],
+	"tm": [],
+	"wd": [
+		"Il sito di BLU Vigilanza: home con il faro, numeri e «Chi siamo», i quattro pilastri con immagini concettuali, i sei servizi BLU, la mappa della copertura e le tecnologie."
+	],
+	"pv": {
+		"src": "tiles/blu-web.webp",
+		"w": 1080,
+		"h": 1350,
+		"alt": "Il sito di BLU Vigilanza: home, numeri e pilastri"
+	},
+	"g2": 1,
+	"year": 2026
+}

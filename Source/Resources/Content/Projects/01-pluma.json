@@ -1,0 +1,243 @@
+{
+	"id": "pluma",
+	"name": "Pluma",
+	"cats": [
+		"brand"
+	],
+	"kind": "Brand identity & brand guideline",
+	"sector": "Intelligenza artificiale per la manifattura",
+	"scope": [
+		"Brand identity",
+		"Brand guideline",
+		"Applicazioni"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/pluma.jpg",
+		"w": 1700,
+		"h": 1868,
+		"alt": "Borraccia, biglietti da visita e logo Pluma su fondo viola"
+	},
+	"lead": "Dai documenti ai dati: un'identità che racconta l'intelligenza che produce.",
+	"year": "2026",
+	"pc": "#9C52F2",
+	"fg": "#FFFFFF",
+	"palette": [
+		"#9C52F2",
+		"#1E1941",
+		"#DEDDEE",
+		"#2F0A55"
+	],
+	"shots": [
+		{
+			"src": "tiles/pluma-2.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Costruzione geometrica del simbolo Pluma"
+		},
+		{
+			"src": "tiles/pluma-3.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Palette Pluma: Pluma Violet, Deep Indigo e Mist Lavender"
+		},
+		{
+			"src": "tiles/pluma-4.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Tipografia di Pluma: Host Grotesk personalizzato e Inter"
+		},
+		{
+			"src": "tiles/pluma-5.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Logo Pluma in negativo su fondo Deep Indigo"
+		},
+		{
+			"src": "tiles/pluma-6.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "T-shirt scura con il simbolo Pluma"
+		},
+		{
+			"src": "tiles/pluma-7.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Smartwatch con il simbolo Pluma come icona"
+		},
+		{
+			"src": "tiles/pluma-8.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Badge con lanyard e tote bag Pluma"
+		},
+		{
+			"src": "tiles/pluma-9.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Borraccia viola e cappellino con il marchio Pluma"
+		},
+		{
+			"src": "tiles/pluma-10.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Biglietti da visita Pluma su fondo scuro lucido"
+		},
+		{
+			"src": "tiles/pluma-11.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Icona dell'app Pluma sullo smartphone e sito nel browser"
+		},
+		{
+			"src": "tiles/pluma-12.webp",
+			"w": 1500,
+			"h": 1061,
+			"alt": "Affissione con il payoff «Dai documenti ai dati. L'intelligenza che produce.»"
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/pluma-13.webp",
+				"w": 1500,
+				"h": 1061,
+				"alt": "Tre storie social Pluma con il simbolo ingrandito"
+			},
+			"fx": 50
+		},
+		{
+			"s": 7,
+			"fx": 95
+		},
+		{
+			"s": 10,
+			"fx": 30
+		}
+	],
+	"intro": [
+		"Pluma è un progetto di brand identity sviluppato per un'azienda specializzata in soluzioni di intelligenza artificiale applicate al settore manifatturiero. Ho curato ogni fase del progetto, dal concept al logo, dal sistema visivo alle applicazioni.",
+		"L'obiettivo era costruire un'identità capace di comunicare innovazione, precisione e affidabilità, traducendo la complessità tecnologica in un linguaggio semplice, riconoscibile e contemporaneo, coerente su tutti i punti di contatto, digitali e fisici."
+	],
+	"steps": [
+		{
+			"s": 0,
+			"t": "Il segno nasce dalla connessione",
+			"d": "Un esagono che richiama precisione e solidità industriale, con percorsi interconnessi al suo interno: documenti, dati e informazioni acquisiti, collegati e trasformati. Nello spazio negativo emerge la «P».",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 3,
+			"t": "In positivo e in negativo",
+			"d": "Simbolo e logotipo mantengono forza e leggibilità anche in negativo, sui colori del brand.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 1,
+			"t": "Tre colori",
+			"d": "Pluma Violet, Deep Indigo e Mist Lavender traducono innovazione, precisione e affidabilità e lavorano in modo coordinato tra identità, interfacce e materiali corporate.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 2,
+			"t": "Una tipografia su misura",
+			"d": "Host Grotesk, scelto per le proporzioni solide e la morbidezza delle forme, è stato personalizzato con tagli diagonali e terminali netti che riprendono la geometria del simbolo. Inter lo affianca come carattere secondario.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 4,
+			"t": "Dall'identità all'abbigliamento",
+			"d": "Il simbolo e il wordmark su un capo scuro: il brand esce dallo schermo e diventa un oggetto da indossare.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 5,
+			"t": "Anche in piccolo",
+			"d": "Il simbolo funziona come icona anche a dimensioni minime, su uno smartwatch.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 6,
+			"t": "Badge e tote bag",
+			"d": "Gradienti viola e linee dell'esagono in filigrana accompagnano i materiali di uso quotidiano.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 7,
+			"t": "Borraccia e cappellino",
+			"d": "Il marchio in verticale sulla borraccia e il simbolo sul cappellino: oggetti semplici, riconoscibili.",
+			"fx": 30,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 8,
+			"t": "Biglietti da visita",
+			"d": "Fronte e retro nei colori del brand, con il wordmark e il payoff in evidenza.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 9,
+			"t": "App e sito",
+			"d": "Il simbolo come icona dell'app e il sito in un browser: la stessa identità su schermo.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 10,
+			"t": "Dai documenti ai dati",
+			"d": "Il payoff «L'intelligenza che produce» in grande formato, su un'affissione.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		}
+	],
+	"closing": "Un'identità che trasforma la complessità tecnologica in un sistema semplice, coerente e scalabile.",
+	"role": "Brand identity dall'ideazione alle applicazioni",
+	"solo": [
+		"Brand identity",
+		"Brand guideline",
+		"Materiale offline",
+		"Social e digitale"
+	],
+	"tm": [],
+	"wd": [
+		"Il simbolo che unisce una struttura esagonale e un sistema di percorsi interconnessi, con la «P» nello spazio negativo; il payoff «L'intelligenza che produce».",
+		"Il manuale del brand: costruzione del logo, spaziature, palette, tipografia e regole d'uso.",
+		"Applicazioni fisiche: t-shirt, badge, tote bag, borraccia, cappellino, biglietti da visita e affissione.",
+		"Applicazioni digitali: icona dell'app, anteprima del sito e contenuti social."
+	],
+	"pv": {
+		"src": "tiles/pluma-ico.webp",
+		"w": 840,
+		"h": 1050
+	}
+}

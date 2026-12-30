@@ -1,0 +1,194 @@
+{
+	"id": "cala",
+	"name": "Cala Tin Puglia",
+	"cats": [
+		"brand"
+	],
+	"kind": "Brand identity & packaging",
+	"sector": "Food take-away",
+	"scope": [
+		"Packaging",
+		"Brand identity"
+	],
+	"team": true,
+	"cover": {
+		"src": "img/cala.jpg",
+		"w": 1700,
+		"h": 1868,
+		"alt": "Bicchieri, logo e illustrazioni del take-away Cala Tin Puglia"
+	},
+	"lead": "Il packaging come racconto: Bari Vecchia e la convivialità, dentro una confezione.",
+	"pc": "#C58B65",
+	"fg": "#2A1810",
+	"palette": [
+		"#BD8F6D",
+		"#EBE0CE",
+		"#504741",
+		"#C9BAAC"
+	],
+	"shots": [
+		{
+			"src": "tiles/cala-8.webp",
+			"w": 1200,
+			"h": 770,
+			"alt": "Logo Cala Tin Puglia a rilievo su carta terracotta"
+		},
+		{
+			"src": "tiles/cala-2.webp",
+			"w": 1050,
+			"h": 508,
+			"alt": "Logo Cala Tin Puglia color crema su fondo terracotta"
+		},
+		{
+			"src": "tiles/cala-7.webp",
+			"w": 1200,
+			"h": 788,
+			"alt": "Shopper in carta kraft con il logo Cala Tin Puglia"
+		},
+		{
+			"src": "tiles/cala-1.webp",
+			"w": 1190,
+			"h": 1110,
+			"alt": "Bicchieri take-away con illustrazioni in bianco e nero"
+		},
+		{
+			"src": "tiles/cala-3.webp",
+			"w": 1078,
+			"h": 534,
+			"alt": "Illustrazione di un uomo sdraiato su texture grigia"
+		},
+		{
+			"src": "tiles/cala-4.webp",
+			"w": 758,
+			"h": 1422,
+			"alt": "Packaging Cala con illustrazione di Bari Vecchia"
+		},
+		{
+			"src": "tiles/cala-5.webp",
+			"w": 758,
+			"h": 1420,
+			"alt": "Packaging Cala con mano che regge un oggetto"
+		},
+		{
+			"src": "tiles/cala-6.webp",
+			"w": 757,
+			"h": 1420,
+			"alt": "Carta da imballo Cala con personaggio illustrato"
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/cala-b1.webp",
+				"w": 1100,
+				"h": 725,
+				"alt": "Tovaglietta Cala con la mappa di Bari e la mano illustrata"
+			}
+		},
+		{
+			"sh": {
+				"src": "tiles/cala-b2.webp",
+				"w": 836,
+				"h": 946,
+				"alt": "Tovagliolo Cala con i personaggi illustrati"
+			}
+		},
+		{
+			"sh": {
+				"src": "tiles/cala-b3.webp",
+				"w": 1100,
+				"h": 677,
+				"alt": "Sacchetti kraft Cala con la grafica «Calati con la mano»"
+			}
+		}
+	],
+	"intro": [
+		"Cala Tin Puglia è un take-away che racconta la tradizione gastronomica pugliese in una forma contemporanea. Il progetto ha riguardato il logo, l'identità visiva e un sistema di packaging completo.",
+		"Il visual è chiaro, semplice e allo stesso tempo impattante: richiama la tradizione barese con toni vintage e rustici, ma si fonde con le linee pulite e flat del design moderno. Ogni confezione porta questo racconto: illustrazioni, texture e palette evocano Bari Vecchia e la convivialità del cibo condiviso."
+	],
+	"steps": [
+		{
+			"s": 1,
+			"t": "Il logo",
+			"d": "Una tipografia creata su misura a partire dal monogramma: il gioco tra corsivo e minuscolo dà forme morbide dal tono rustico, con uno stile vintage che si addice al progetto food. «Tin Puglia» è spaziato in maiuscolo.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 0,
+			"t": "Il monogramma",
+			"d": "Un monogramma innovativo, intersecato e nascosto nella tipografia, che richiama il «Tin», elemento iconico di tutto il concept comunicativo del brand.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 4,
+			"t": "Illustrazioni",
+			"d": "Personaggi illustrati su texture grigie e materiche: un linguaggio visivo che racconta la vita quotidiana e la convivialità.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 2,
+			"t": "La shopper",
+			"d": "Il lettering color terracotta sulla carta kraft: il segno continua anche sul fianco della shopper, e il brand resta riconoscibile in ogni dettaglio.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 3,
+			"t": "I bicchieri",
+			"d": "L'oggetto più riconoscibile del take-away: illustrazioni in bianco e nero che trasformano un pezzo d'uso quotidiano in racconto.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 5,
+			"t": "Bari Vecchia in confezione",
+			"d": "Scorci e architetture illustrati evocano Bari Vecchia; la palette terrosa richiama pietra, cotto e cucina.",
+			"fx": 50,
+			"fy": 40,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 6,
+			"t": "Gesti e piccole scene",
+			"d": "Mani, oggetti, dettagli: la confezione racconta il gesto del cibo condiviso.",
+			"fx": 50,
+			"fy": 40,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 7,
+			"t": "Carta da imballo",
+			"d": "Un sistema completo: anche la carta da imballo porta personaggio e texture, per mantenere ogni confezione dentro lo stesso racconto.",
+			"fx": 50,
+			"fy": 40,
+			"z": 1,
+			"fit": "cover"
+		}
+	],
+	"closing": "Trasformare ogni confezione in un racconto visivo, capace di comunicare autenticità, calore e legame con il territorio.",
+	"role": "Logo, identità visiva e sistema di packaging",
+	"solo": [],
+	"tm": [
+		"Brand identity",
+		"Packaging"
+	],
+	"wd": [
+		"Il logo a pennello color crema su terracotta, con una tipografia creata su misura dal monogramma, e un linguaggio illustrato fatto di personaggi, texture e scorci di Bari Vecchia.",
+		"Un sistema completo: bicchieri, confezioni, carta da imballo e shopper con personaggi e texture, perché ogni confezione sia un piccolo racconto."
+	]
+}
