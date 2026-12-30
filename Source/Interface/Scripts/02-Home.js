@@ -31,8 +31,8 @@ AREAS=trDeep(AREAS);TOOLS=trDeep(TOOLS);
   (function(){
     var P=function(c,t){return '<span class="pl '+c+'">'+t+'</span>'};
     st.innerHTML=LANG==='en'
-      ?"I'm Maria Carmela, a graphic and web designer from Bari. For over six years I've worked on "+P('p1','visual identities')+", "+P('p2','packaging')+" and "+P('p3','digital experiences')+". I like to understand what makes a project different, before deciding what it should look like."
-      :"Sono Maria Carmela, una graphic e web designer di Bari. Da oltre sei anni mi occupo di "+P('p1','identità visive')+", "+P('p2','packaging')+" ed "+P('p3','esperienze digitali')+". Mi piace capire cosa rende diverso un progetto, prima ancora di decidere che aspetto dargli.";
+      ?"I'm Maria Carmela, a graphic and web designer from Bari. I work on "+P('p1','visual identities')+", "+P('p2','packaging')+" and "+P('p3','digital experiences')+". I like to understand what makes a project different, before deciding what it should look like."
+      :"Sono Maria Carmela, una graphic e web designer di Bari. Mi occupo di "+P('p1','identità visive')+", "+P('p2','packaging')+" ed "+P('p3','esperienze digitali')+". Mi piace capire cosa rende diverso un progetto, prima ancora di decidere che aspetto dargli.";
     var out=[];
     Array.prototype.slice.call(st.childNodes).forEach(function(n){
       if(n.nodeType===3)n.textContent.split(/\s+/).filter(Boolean).forEach(function(w){var s=document.createElement('span');s.className='w';s.textContent=w;if(/^[,.;:!?]+$/.test(w))s.setAttribute('data-pn','1');out.push(s)});
