@@ -1,0 +1,270 @@
+{
+	"id": "traetta",
+	"name": "Traetta",
+	"cats": [
+		"social",
+		"uxui"
+	],
+	"kind": "Social media e sito web",
+	"sector": "Corporate & tone of voice",
+	"scope": [
+		"Social design",
+		"Tone of voice",
+		"Sito web"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/traetta.jpg",
+		"w": 1700,
+		"h": 1723,
+		"alt": "Sei post social di Traetta Ecologia su fondo azzurro: Bath-man, monoblocchi, eventi, smaltimento rifiuti, presepe e ISO 9001"
+	},
+	"lead": "Una comunicazione corporate più riconoscibile, con un tono leggero e ironico.",
+	"ig": "traettaecologia",
+	"pc": "#73DEE8",
+	"fg": "#0E2A3F",
+	"palette": [
+		"#73DEE8",
+		"#19344A",
+		"#F8F7F3",
+		"#59B6C2"
+	],
+	"shots": [
+		{
+			"src": "tiles/traetta-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 01 · Smaltimento rifiuti",
+			"copy": [
+				"Rifiuti solidi o liquidi, civili o industriali: con Traetta Ecologia la gestione è completa e sicura.",
+				"Dal prelievo al trasporto, fino al conferimento finale, ogni fase è gestita con attenzione e professionalità.",
+				"♻️ Smaltire correttamente significa rispettare l’ambiente e proteggere il territorio.",
+				"#traettaecologia #smaltimentorifiuti"
+			]
+		},
+		{
+			"src": "tiles/traetta-2.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 02 · Certificazione ISO 9001",
+			"copy": [
+				"Traetta Ecologia opera secondo la certificazione ISO 9001 per assicurare processi controllati, interventi efficaci e risultati affidabili.",
+				"#traettaecologia #certificazioneiso"
+			]
+		},
+		{
+			"src": "tiles/traetta-3.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 03 · Noleggio monoblocchi",
+			"copy": [
+				"Hai bisogno di uno spazio funzionale e sicuro?",
+				"I nostri monoblocchi modulari sono pronti per diventare uffici, magazzini, spogliatoi o infermerie.",
+				"Soluzioni su misura a noleggio per il tuo spazio operativo ovunque serva.",
+				"#traettaecologia #monoblocchi"
+			]
+		},
+		{
+			"src": "tiles/traetta-4.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 04 · Eventi estivi in sicurezza",
+			"copy": [
+				"Eventi in sicurezza?",
+				"🔹 Noleggio transenne",
+				"🔹 Noleggio bagni mobili",
+				"Tutto sotto controllo, anche fuori dal palco.",
+				"#traettaecologia #transenne #bagnimobili #sebach"
+			]
+		},
+		{
+			"src": "tiles/traetta-5.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 05 · Bath-man risponde",
+			"copy": [
+				"In un mondo dove le persone vogliono sentirsi al sicuro, Bath-man è l’eroe di cui abbiamo bisogno.",
+				"#traettaecologia #bagnimobili #sebach"
+			]
+		},
+		{
+			"src": "tiles/traetta-6.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 06 · Auguri di Natale",
+			"copy": [
+				"Ci sono voluti più di 2000 anni, ma finalmente anche il presepe ha tutti i servizi 😉",
+				"Buon Natale e buone feste da tutto il team di Traetta Ecologia!",
+				"#traettaecologia #natale #feste"
+			]
+		},
+		{
+			"src": "tiles/traetta-s1.webp",
+			"w": 1700,
+			"h": 831,
+			"alt": "Il sito di Traetta Ecologia: home con lo slogan «Per ogni necessità»",
+			"nog": 1
+		},
+		{
+			"src": "tiles/traetta-s2.webp",
+			"w": 1700,
+			"h": 833,
+			"alt": "La sezione dei servizi ambientali professionali",
+			"nog": 1
+		},
+		{
+			"src": "tiles/traetta-s3.webp",
+			"w": 1700,
+			"h": 828,
+			"alt": "La sezione Sebach: «Sempre pronti. Sempre presenti.»",
+			"nog": 1
+		},
+		{
+			"src": "tiles/traetta-p1.webp",
+			"w": 1700,
+			"h": 831,
+			"alt": "La pagina Sebach: «Un bagno Sebach per ogni esigenza»",
+			"nog": 1
+		},
+		{
+			"src": "tiles/traetta-p2.webp",
+			"w": 1700,
+			"h": 791,
+			"alt": "La pagina Sebach: leader nel noleggio di bagni mobili, con le linee Mobile ed Elite",
+			"nog": 1
+		},
+		{
+			"src": "tiles/traetta-p5.webp",
+			"w": 1700,
+			"h": 805,
+			"alt": "La pagina Sebach: «Il bagno dove non c'è bagno» e le soluzioni igieniche",
+			"nog": 1
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/traetta-5.webp",
+				"w": 1080,
+				"h": 1350,
+				"alt": "Post 05 · Bath-man risponde"
+			}
+		},
+		{
+			"sh": {
+				"src": "tiles/traetta-6.webp",
+				"w": 1080,
+				"h": 1350,
+				"alt": "Post 06 · Auguri di Natale"
+			}
+		},
+		{
+			"sh": {
+				"src": "tiles/traetta-3.webp",
+				"w": 1080,
+				"h": 1350,
+				"alt": "Post 03 · Noleggio monoblocchi"
+			}
+		}
+	],
+	"intro": [
+		"Sviluppo di contenuti social per Traetta Ecologia, rivenditore e partner di I Love Sebach.",
+		"Il feed alterna post informativi su servizi e certificazioni a contenuti più leggeri legati a eventi e ricorrenze, con il personaggio «Bath-man» e un tono ironico che avvicina il pubblico senza perdere autorevolezza."
+	],
+	"steps": [],
+	"closing": "Una comunicazione corporate più riconoscibile e accessibile, senza perdere autorevolezza.",
+	"role": "Social design, sito web e identità di brand",
+	"solo": [
+		"Sito web",
+		"Grafiche dei post",
+		"Gestione social e pubblicazione"
+	],
+	"tm": [
+		"Brand identity"
+	],
+	"wd": [
+		"L'identità di Traetta Ecologia, punto di partenza per i contenuti social e per il sito.",
+		"Il sito web di Traetta Ecologia, in continuità con il brand.",
+		"Post su smaltimento, noleggi, certificazione, eventi e ricorrenze: azzurro e blu, marchio del partner Sebach sempre ben visibile e un tono più leggero e ironico.",
+		"Pubblicazione e gestione dei contenuti sul profilo Instagram, per un feed coerente per colore, impaginazione e tono."
+	],
+	"pv": {
+		"src": "tiles/traetta-5.webp",
+		"w": 1080,
+		"h": 1350,
+		"alt": "Post 05 · Bath-man risponde"
+	},
+	"hs": [
+		{
+			"src": "tiles/traetta-5.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 05 · Bath-man risponde"
+		},
+		{
+			"src": "tiles/traetta-3.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 03 · Noleggio monoblocchi"
+		},
+		{
+			"src": "tiles/traetta-6.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 06 · Auguri di Natale"
+		}
+	],
+	"web": "https://www.traettaecologia.com/",
+	"site": {
+		"t": "Il sito web",
+		"d": "Il sito di Traetta Ecologia presenta i servizi ambientali e la partnership con Sebach in modo chiaro, con un percorso che porta dritto al contatto.",
+		"menu": [
+			"Home",
+			"Azienda",
+			"Servizi",
+			"Sebach",
+			"Contatti"
+		],
+		"lab": "Struttura della home",
+		"secs": [
+			{
+				"t": "Servizi ambientali professionali",
+				"d": "L'apertura con il titolo e un invito a scoprire i servizi."
+			},
+			{
+				"t": "Quattro servizi",
+				"d": "Noleggio di bagni mobili e box prefabbricati, espurgo con autobotte, pulizia di serbatoi e smaltimento dei rifiuti."
+			},
+			{
+				"t": "Sempre pronti. Sempre presenti.",
+				"d": "Il rivenditore autorizzato Sebach e le quattro linee: Mobile, Elite, Stay e Wood."
+			},
+			{
+				"t": "Soluzioni su misura per ogni realtà",
+				"d": "Cantieri, privati, pro loco, enti pubblici, ospedali, aziende, eventi e lidi."
+			},
+			{
+				"t": "Contattaci",
+				"d": "Un modulo di contatto, i recapiti e i profili social."
+			}
+		],
+		"imgs": [
+			6,
+			7,
+			8,
+			9,
+			10,
+			11
+		],
+		"span": [
+			6,
+			9
+		]
+	},
+	"pvw": {
+		"src": "tiles/traetta-web.webp",
+		"w": 1080,
+		"h": 1350,
+		"alt": "Il sito di Traetta Ecologia: home con i servizi"
+	}
+}

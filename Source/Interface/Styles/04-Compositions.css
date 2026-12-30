@@ -1,0 +1,31 @@
+/* composizione di ritagli */
+.comp{position:relative;width:100%;aspect-ratio:1.25;--mx:0;--my:0}
+.cc{position:absolute;margin:0;border-radius:16px;overflow:hidden;background:#F2F2F0;box-shadow:0 34px 60px -24px rgba(0,0,0,.4),0 10px 24px -10px rgba(0,0,0,.25);will-change:transform;
+  transform:translate3d(calc(var(--mx)*var(--d)*1px),calc(var(--my)*var(--d)*1px),0) rotate(var(--r,0deg));
+  transition:transform .8s var(--out),opacity .9s var(--out),scale 1.2s var(--out),translate 1.2s var(--out);transition-delay:0s,calc(var(--k)*120ms),calc(var(--k)*120ms),calc(var(--k)*120ms)}
+.cc img{width:100%;height:100%;object-fit:cover;object-position:var(--fx) var(--fy);transform:scale(var(--z));transform-origin:var(--fx) var(--fy)}
+.c1{left:0;top:9%;width:57%;height:64%;--r:-3deg;--d:7;--k:0}
+.c2{left:53%;top:0;width:34%;height:58%;--r:4deg;--d:14;--k:1}
+.c3{left:28%;top:56%;width:62%;height:40%;--r:-1.5deg;--d:10;--k:2}
+.pjb[data-id=pluma] .c1,.sc[data-id=pluma] .c1{left:0;top:5%;width:60%;height:58%;--r:-3deg}
+.pjb[data-id=pluma] .c2,.sc[data-id=pluma] .c2{left:57%}
+.pjb[data-id=cala] .c1,.sc[data-id=cala] .c1{left:0;top:6%;width:60%;height:auto;aspect-ratio:1.52;--r:-3deg}
+.pjb[data-id=cala] .c2,.sc[data-id=cala] .c2{left:58%;top:0;width:34%;height:auto;aspect-ratio:.88;--r:4deg}
+.pjb[data-id=cala] .c3,.sc[data-id=cala] .c3{left:21%;top:47%;width:56%;height:auto;aspect-ratio:1.62;--r:-1.5deg}
+.pjb[data-id=cala] .c1,.sc[data-id=cala] .c1{outline:3px solid #F6EBD8;outline-offset:-3px}
+.pjb[data-id=ambriola] .c1,.sc[data-id=ambriola] .c1{left:5%;top:2%;width:42.2%;height:66%;--r:-3deg}
+.pjb[data-id=ambriola] .c3,.sc[data-id=ambriola] .c3{top:64%;height:35%}
+.pjb[data-id=traetta] .comp,.sc[data-id=traetta] .comp{aspect-ratio:1.38}
+.pjb[data-id=traetta] .cc,.sc[data-id=traetta] .cc{height:auto;aspect-ratio:4/5;width:36.5%}
+.pjb[data-id=traetta] .c1,.sc[data-id=traetta] .c1{left:0;top:15%;--r:-4deg;z-index:3}
+.pjb[data-id=traetta] .c2,.sc[data-id=traetta] .c2{left:31.75%;top:1%;--r:2deg;z-index:2}
+.pjb[data-id=traetta] .c3,.sc[data-id=traetta] .c3{left:63.5%;top:17%;--r:4.5deg;z-index:1}
+/* Blu Vigilanza: composizione simmetrica con finestra browser al centro */
+.pjb[data-id=blu] .comp{aspect-ratio:2.42}
+.pjb[data-id=blu] .cc{height:auto;border-radius:14px}
+.pjb[data-id=blu] .c1{left:19.5%;top:7%;width:61%;aspect-ratio:1.72;--r:0deg;--d:6;z-index:3;display:flex;flex-direction:column;background:#EBF1F2}
+.pjb[data-id=blu] .c1::before{content:"";flex:none;height:clamp(14px,2.2vw,26px);background:radial-gradient(circle,#F26B5E 0 40%,transparent 44%) clamp(8px,1.2vw,14px) 50%/clamp(10px,1.4vw,16px) 100% no-repeat,radial-gradient(circle,#F5BF4F 0 40%,transparent 44%) calc(clamp(8px,1.2vw,14px) + clamp(12px,1.7vw,20px)) 50%/clamp(10px,1.4vw,16px) 100% no-repeat,radial-gradient(circle,#61C554 0 40%,transparent 44%) calc(clamp(8px,1.2vw,14px) + clamp(24px,3.4vw,40px)) 50%/clamp(10px,1.4vw,16px) 100% no-repeat,#1B2A3A;box-shadow:inset 0 -1px 0 rgba(255,255,255,.08)}
+.pjb[data-id=blu] .c1 img{flex:1;min-height:0;height:auto}
+.pjb[data-id=blu] .c2{left:0;top:25%;width:33%;aspect-ratio:1.2;--r:-5deg;--d:12;z-index:1}
+.pjb[data-id=blu] .c3{left:67%;top:27%;width:33%;aspect-ratio:1.2;--r:5deg;--d:12;z-index:2}
+.js .comp.pre .cc{opacity:0;scale:.8;translate:0 60px}

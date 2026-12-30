@@ -1,0 +1,273 @@
+{
+	"id": "builda",
+	"name": "Builda",
+	"cats": [
+		"social"
+	],
+	"kind": "Brand identity, pannelli di cantiere & piano social",
+	"sector": "Costruzioni",
+	"scope": [
+		"Brand identity",
+		"Pannelli di cantiere",
+		"Piano social",
+		"Post e caroselli"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/builda.jpg",
+		"w": 1700,
+		"h": 1868,
+		"alt": "Facciata BUILDA, scritta Build a vision e piano social su fondo antracite"
+	},
+	"lead": "BUILDA è un'impresa di costruzioni. Una sola direzione visiva, «vedere prima, leggere dopo», lega il brand, il cantiere e il racconto online.",
+	"pc": "#232828",
+	"fg": "#FFFFFF",
+	"palette": [
+		"#232828",
+		"#D02C2D",
+		"#FFFFFF",
+		"#8B9291"
+	],
+	"shots": [
+		{
+			"src": "tiles/builda-p1-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 01 · Il segno BUILDA",
+			"slides": [
+				{
+					"src": "tiles/builda-p1-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p1-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p1-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p1-4.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Un segno, una direzione.",
+				"Due tratti, un equilibrio, una visione che prende forma.",
+				"Build a vision.",
+				"#builda #buildavision #brandidentity #architettura #progettazione #costruzioni #constructioncompany"
+			]
+		},
+		{
+			"src": "tiles/builda-p2.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 02 · Build a vision",
+			"copy": [
+				"Ogni progetto nasce da una visione. Un’esigenza da capire, uno spazio da interpretare, una soluzione da costruire.",
+				"Builda unisce progettazione, tecnica ed estetica per creare luoghi funzionali, contemporanei e fatti per durare. Non costruiamo solo edifici: diamo forma a nuovi modi di abitare.",
+				"Build a vision.",
+				"#builda #buildavision #architettura #progettazione #costruzioni #architetturacontemporanea #nuovecostruzioni"
+			]
+		},
+		{
+			"src": "tiles/builda-p3-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 03 · Funzionalità, innovazione, estetica",
+			"slides": [
+				{
+					"src": "tiles/builda-p3-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p3-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p3-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p3-4.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Una casa non è solo ciò che si vede.",
+				"È come ci entri, come ti muovi, come usi ogni spazio. È la luce che attraversa le stanze, la precisione delle soluzioni tecniche, la cura dei dettagli.",
+				"Per BUILDA funzionalità, innovazione ed estetica non sono tre cose diverse. Sono lo stesso progetto.",
+				"#builda #buildavision #architettura #progettazione #costruzioni #designarchitettonico #qualitàcostruttiva"
+			]
+		},
+		{
+			"src": "tiles/builda-p4-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 04 · Materia",
+			"slides": [
+				{
+					"src": "tiles/builda-p4-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p4-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p4-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p4-4.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Scegliere un materiale non è solo una questione di aspetto.",
+				"È una scelta che riguarda durata, comfort e coerenza con l’intero progetto.",
+				"Per Builda ogni materiale deve essere bello oggi e affidabile nel tempo.",
+				"#builda #buildavision #architettura #progettazione #costruzioni #materiali #designarchitettonico"
+			]
+		},
+		{
+			"src": "tiles/builda-p5.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 05 · Progettare con la luce",
+			"copy": [
+				"La luce naturale può cambiare uno spazio da cima a fondo.",
+				"Orientamento, dimensione delle aperture e distribuzione degli ambienti decidono come una casa si percepisce, quanto è confortevole e come si vive nelle diverse ore del giorno.",
+				"Progettare la luce significa progettare il modo di abitare.",
+				"In quale stanza della casa cerchi più luce?",
+				"#builda #buildavision #architettura #progettazione #costruzioni #lucenaturale #comfortabitativo #architetturaeluce"
+			]
+		},
+		{
+			"src": "tiles/builda-p6-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 06 · Dall’esigenza alla soluzione",
+			"slides": [
+				{
+					"src": "tiles/builda-p6-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p6-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p6-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/builda-p6-4.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Ogni progetto parte da una domanda: come verrà vissuto questo spazio?",
+				"Ascoltare le esigenze. Leggere il contesto. Definire le priorità. Coordinare ogni fase. È così che un’idea diventa una soluzione concreta.",
+				"Il metodo Builda segue il progetto dalla prima visione alla consegna, tenendo insieme qualità architettonica e precisione costruttiva.",
+				"#builda #buildavision #architettura #progettazione #costruzioni #metodoprogettuale #dalprogettoallarealtà"
+			]
+		},
+		{
+			"src": "tiles/builda-p7.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 07 · Una casa funziona prima di stupire",
+			"copy": [
+				"La qualità di una casa si misura nella vita di tutti i giorni.",
+				"Percorsi chiari, ambienti ben distribuiti, spazi per contenere, connessioni che funzionano: così abitare diventa più semplice.",
+				"Quando la funzione è progettata bene, l’estetica arriva da sé.",
+				"#builda #buildavision #architettura #progettazione #costruzioni #interiordesign #spaziabitativi #distribuzionedeglispazi"
+			]
+		},
+		{
+			"src": "tiles/builda-p8.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 08 · La qualità è anche ciò che non si vede",
+			"copy": [
+				"Una parte importante della qualità di un edificio resta nascosta.",
+				"Strutture, isolamento, impermeabilizzazione, impianti, giunti e drenaggi lavorano insieme per garantire sicurezza, comfort e durata.",
+				"La buona costruzione si riconosce con il tempo.",
+				"#builda #buildavision #architettura #progettazione #costruzioni #qualitàcostrutti"
+			]
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/builda-h1.webp",
+				"w": 1590,
+				"h": 1000,
+				"alt": "La scritta BUILDA sulla facciata di un edificio"
+			},
+			"fx": 58
+		},
+		{
+			"sh": {
+				"src": "tiles/builda-h2.webp",
+				"w": 716,
+				"h": 892,
+				"alt": "Anteprima del feed Instagram BUILDA"
+			},
+			"fx": 50
+		},
+		{
+			"sh": {
+				"src": "tiles/builda-h3.webp",
+				"w": 1598,
+				"h": 1000,
+				"alt": "Recinzione di cantiere con la scritta «Build a vision» e il logo BUILDA"
+			},
+			"fx": 50
+		}
+	],
+	"intro": [
+		"Per loro abbiamo curato l'identità del brand, tutti i pannelli grafici per i cantieri e il piano strategico social, con un'unica direzione visiva.",
+		"La linea editoriale si regge su una regola semplice, «vedere prima, leggere dopo»: fotografie sempre a tutta pagina, titoli in maiuscolo, parole chiave in minuscolo e giganti, annotazioni tecniche con punto rosso e filo bianco."
+	],
+	"steps": [],
+	"closing": "Una sola direzione visiva: vedere prima, leggere dopo.",
+	"role": "Brand identity, pannelli di cantiere, strategia e design dei contenuti social",
+	"solo": [
+		"Brand identity",
+		"Pannelli di cantiere",
+		"Piano social",
+		"Direzione visiva",
+		"Grafiche dei post",
+		"Copy e hashtag"
+	],
+	"tm": [],
+	"wd": [
+		"L'identità visiva di BUILDA, dal segno al sistema grafico.",
+		"Tutti i pannelli grafici per i cantieri, coerenti con l'identità del brand.",
+		"Il piano strategico social, dal brand alle tematiche di progetto.",
+		"Fotografia a tutta pagina, titoli in maiuscolo, parole chiave giganti e un segno distintivo: il punto rosso che chiude ogni titolo.",
+		"Post statici e caroselli sul feed: dal segno del brand ai materiali, alla luce, agli spazi.",
+		"Testi e hashtag di ogni post, con una domanda finale per coinvolgere chi legge."
+	],
+	"ig": "builda.construction",
+	"year": 2026
+}

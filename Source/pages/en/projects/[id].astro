@@ -1,0 +1,12 @@
+---
+import Page from "../../../Interface/Layouts/Page.astro";
+import { loadProjects } from "../../../Application/Content.js";
+
+export function getStaticPaths() {
+	return loadProjects().map((project) => ({ params: { id: project.id } }));
+}
+
+const { id } = Astro.params;
+---
+
+<Page language="en" view="project" id={id} />

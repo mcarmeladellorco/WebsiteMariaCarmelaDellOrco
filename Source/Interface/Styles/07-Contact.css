@@ -1,0 +1,31 @@
+/* ============ CONTATTI ============ */
+.kh{padding:clamp(120px,14vw,190px) var(--pad) 0;max-width:1760px;margin:0 auto;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(24px,5vw,90px);align-items:end}
+.kh h1{font-size:var(--t1)}
+.kh p{font-size:var(--lead);line-height:1.28;max-width:24em;margin-top:clamp(18px,3vw,34px)}
+.kh-il{--il:var(--fg);width:100%;max-width:320px;aspect-ratio:520/591;justify-self:center}
+.kr{max-width:1760px;margin:0 auto;padding:clamp(40px,6vw,90px) var(--pad) clamp(70px,9vw,140px)}
+.kro{display:grid;grid-template-columns:clamp(110px,14vw,220px) minmax(0,1fr) auto;gap:18px;align-items:center;padding:clamp(24px,3.4vw,50px) 0;border-top:1px solid var(--line);position:relative;isolation:isolate;transition:color .3s}
+.kro:last-child{border-bottom:1px solid var(--line)}
+.kro::before{content:"";position:absolute;inset:0;margin:0 calc(var(--pad)*-1);background:var(--rc);transform:scaleY(0);transform-origin:50% 100%;transition:transform .55s var(--ease);z-index:-1}
+.kro:hover::before{transform:scaleY(1)}
+.kro:hover{color:var(--rf)}
+.kro .kl{opacity:.7}
+.kv{font-family:var(--ser);font-size:var(--t4);line-height:1.02;letter-spacing:-.02em;overflow-wrap:anywhere}
+.kv::after{content:"";position:absolute;inset:0;z-index:1}
+.kv small{display:block;font-family:var(--txt);font-size:clamp(15px,1.3vw,19px);letter-spacing:0;margin-top:10px;opacity:.8}
+.kcp{position:relative;z-index:2;padding:11px 20px;border:1px solid currentColor;border-radius:999px;font-weight:600;font-size:15px;transition:background .3s,color .3s}
+.kcp:hover{background:var(--rf,var(--fg));color:var(--rc,var(--bg))}
+.contact{background:var(--acc);color:#222222;padding:clamp(60px,9vw,140px) var(--pad) 22px;position:relative;overflow:hidden}
+.ct-big{font-size:clamp(54px,14.2vw,268px);margin:.04em 0 .12em;white-space:nowrap}
+.ltr{display:inline-block;transition:opacity .8s var(--out),transform .9s var(--out),color .3s}
+.ct-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.mail{font-family:var(--ser);font-size:clamp(21px,5.4vw,64px);letter-spacing:-.015em;background:linear-gradient(currentColor,currentColor) 0 100%/100% 3px no-repeat;padding-bottom:.08em;transition:background-size .5s var(--out)}
+.mail:hover{background-size:0 3px;background-position:100% 100%}
+.contact .btn{background:#222222;color:#EBF1F2}
+.contact .btn.ghost{background:none;color:#222222;border-color:rgba(34,34,34,.4)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.ftr{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(40px,6vw,90px);padding-top:18px;border-top:1px solid rgba(34,34,34,.25)}
+.ftr a:hover{text-decoration:underline}
+body[data-view=contact] .cta{display:none}
+body[data-view=contact] .contact{padding-top:22px;margin-top:0}
+body[data-view=contact] .ftr{margin-top:0;border-top:0;padding-top:0}

@@ -1,0 +1,164 @@
+{
+	"id": "aluxi",
+	"name": "Aluxi",
+	"cats": [
+		"brand",
+		"uxui"
+	],
+	"kind": "Brand identity & sito web",
+	"sector": "Illuminazione sportiva LED",
+	"scope": [
+		"Brand identity",
+		"Sito web"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/aluxi-brand.jpg",
+		"w": 1700,
+		"h": 1815,
+		"alt": "Logo, biglietti da visita e lanyard del brand Aluxi in verde acido e nero"
+	},
+	"lead": "Luce, energia e performance tradotte in un sistema grafico coerente, dal marchio al sito.",
+	"pc": "#7BD83F",
+	"fg": "#0B0B0B",
+	"palette": [
+		"#7BD83F",
+		"#151515",
+		"#F8FCF5",
+		"#434D48"
+	],
+	"shots": [
+		{
+			"src": "tiles/aluxi-g1.webp",
+			"w": 2208,
+			"h": 1392,
+			"alt": "Il marchio Aluxi: verde su nero, nero su verde, versioni positiva e negativa e la X"
+		},
+		{
+			"src": "tiles/aluxi-g2.webp",
+			"w": 2208,
+			"h": 2090,
+			"alt": "La X come fascio di luce e i colori del brand: verde acido e nero"
+		},
+		{
+			"src": "tiles/aluxi-g3.webp",
+			"w": 2208,
+			"h": 1392,
+			"alt": "Il naming: Alpha, luce ed energia, la X, italianità e armonia"
+		},
+		{
+			"src": "tiles/aluxi-p06.webp",
+			"w": 1754,
+			"h": 1104,
+			"alt": "Lanyard Aluxi con il marchio ripetuto"
+		},
+		{
+			"src": "tiles/aluxi-p09.webp",
+			"w": 1754,
+			"h": 1104,
+			"alt": "Brochure e biglietto Aluxi con foto di stadi"
+		},
+		{
+			"src": "tiles/aluxi-p15.webp",
+			"w": 1375,
+			"h": 1419,
+			"alt": "Il sito Aluxi: home, impianti, tecnologia a LED e caso studio",
+			"nog": 1
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/aluxi-p09.webp",
+				"w": 1754,
+				"h": 1104,
+				"alt": "Brochure e biglietto Aluxi con foto di stadi"
+			},
+			"fx": 60
+		},
+		{
+			"sh": {
+				"src": "tiles/aluxi-p06.webp",
+				"w": 1754,
+				"h": 1104,
+				"alt": "Lanyard Aluxi con il marchio ripetuto"
+			},
+			"fx": 58
+		},
+		{
+			"sh": {
+				"src": "tiles/aluxi-p12.webp",
+				"w": 1754,
+				"h": 1104,
+				"alt": "La X bianca tra verde acido e nero"
+			},
+			"fx": 88
+		}
+	],
+	"intro": [
+		"Aluxi è un'azienda di illuminazione sportiva LED. Il progetto, con il brand sviluppato in team, è partito dal marchio e si è esteso al sito web: due capitoli di un'unica identità, dalla visione d'insieme alle soluzioni tecniche.",
+		"L'obiettivo era tradurre luce, energia e performance in un linguaggio visivo coerente e riconoscibile, capace di comunicare innovazione tecnologica, affidabilità e impatto nel contesto sportivo, sia sui materiali di marca sia online."
+	],
+	"steps": [],
+	"closing": "Un sistema visivo solido e duraturo, costruito con un approccio collaborativo.",
+	"role": "Brand identity, sito web e gestione social",
+	"solo": [
+		"Sito web",
+		"Gestione social e pubblicazione",
+		"Campagne"
+	],
+	"tm": [
+		"Brand identity"
+	],
+	"wd": [
+		"Il marchio in minuscolo con la «x» dai tratti obliqui, la coppia verde acido e nero e un sistema di applicazioni coordinate: biglietti da visita, lanyard, righelli.",
+		"Un sito che porta la promessa del brand online: home notturna da stadio, schede per stadi, palazzetti e campi, sezione sulla tecnologia a LED e un impianto già realizzato come prova.",
+		"Gestione dei profili social di Aluxi e pubblicazione dei contenuti, in coerenza con l'identità del brand.",
+		"Campagne di comunicazione nello stesso linguaggio visivo del brand, online e sui materiali."
+	],
+	"ig": "aluxi.lightning",
+	"web": "https://www.aluxi.it/",
+	"mock": {
+		"s": 5,
+		"t": "Un sito che porta la luce online",
+		"d": "Il sito porta online la promessa del brand: una home notturna da stadio, le schede per stadi, palazzetti, campi indoor e outdoor, la sezione sulla tecnologia a LED e un impianto già realizzato come prova.",
+		"l": [
+			"Home",
+			"Impianti",
+			"Tecnologia a LED",
+			"Progetti"
+		]
+	},
+	"pv": {
+		"src": "tiles/aluxi-logo.webp",
+		"w": 1754,
+		"h": 1241,
+		"alt": "Logo Aluxi su fondo verde acido"
+	},
+	"hs": [
+		{
+			"src": "tiles/aluxi-logo.webp",
+			"w": 1754,
+			"h": 1241,
+			"alt": "Logo Aluxi su fondo verde acido"
+		},
+		{
+			"src": "tiles/aluxi-p06.webp",
+			"w": 1754,
+			"h": 1104,
+			"alt": "Lanyard Aluxi con il marchio ripetuto"
+		},
+		{
+			"src": "tiles/aluxi-p09.webp",
+			"w": 1754,
+			"h": 1104,
+			"alt": "Brochure e biglietto Aluxi con foto di stadi"
+		}
+	],
+	"pvw": {
+		"src": "tiles/aluxi-p15-pv.webp",
+		"w": 1375,
+		"h": 1719,
+		"alt": "Il sito Aluxi: home, impianti, tecnologia a LED e caso studio"
+	}
+}

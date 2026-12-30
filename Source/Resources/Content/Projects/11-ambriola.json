@@ -1,0 +1,273 @@
+{
+	"id": "ambriola",
+	"name": "Ambriola",
+	"cats": [
+		"social"
+	],
+	"kind": "Social media",
+	"sector": "Feed informativo e istituzionale",
+	"scope": [
+		"Social design",
+		"Content creation"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/ambriola.jpg",
+		"w": 1700,
+		"h": 1485,
+		"alt": "Sei contenuti social di Ambriola: interni, finiture in PVC, porte blindate, cantiere e vetrate"
+	},
+	"lead": "Un feed ordinato che comunica servizi, competenze e identità aziendale.",
+	"ig": "ambriola.srl",
+	"pc": "#DAD8D3",
+	"fg": "#151515",
+	"palette": [
+		"#DEDEDE",
+		"#686664",
+		"#343232",
+		"#FFFFFF"
+	],
+	"shots": [
+		{
+			"src": "tiles/ambriola-1.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 01 · Porte, finestre, vetrate",
+			"slides": [
+				{
+					"src": "tiles/ambriola-1.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/ambriola-1.mp4"
+				}
+			],
+			"copy": [
+				"Porte, finestre, vetrate.",
+				"Elementi diversi, un’unica visione progettuale.",
+				"Materiali, geometrie e luce costruiscono continuità tra gli spazi e contribuiscono a definire l’identità dell’ambiente.",
+				"#ambriola #design #porte #finestre #vetratepanoramiche"
+			],
+			"kindLabel": "Reel"
+		},
+		{
+			"src": "tiles/ambriola-2.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 02 · Equilibrio",
+			"copy": [
+				"Ogni ambiente nasce dalla ricerca di una giusta proporzione.",
+				"Materiali, luce, volumi e colori dialogano tra loro per creare spazi armoniosi, capaci di trasmettere benessere e naturalezza. Nell'equilibrio che il progetto trova la sua identità.",
+				"#ambriola"
+			]
+		},
+		{
+			"src": "tiles/ambriola-5.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 03 · Tutto prende forma da qui",
+			"slides": [
+				{
+					"src": "tiles/ambriola-5.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/ambriola-5.mp4"
+				}
+			],
+			"copy": [
+				"Tutto prende forma da qui.",
+				"Dall’idea alla materia, dal progetto alla sua realizzazione.",
+				"È in cantiere che lo spazio prende forma e l’architettura diventa concreta.",
+				"#ambriola #design #architettura"
+			],
+			"kindLabel": "Reel"
+		},
+		{
+			"src": "tiles/ambriola-3-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 04 · Il PVC, finiture che vivono di luce",
+			"slides": [
+				{
+					"src": "tiles/ambriola-3-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/ambriola-3-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/ambriola-3-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/ambriola-3-4.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Il PVC è una scelta che unisce estetica e praticità, grazie a finiture versatili e prestazioni affidabili nel tempo.",
+				"Resiste agli agenti esterni, mantiene il colore e richiede una manutenzione minima.",
+				"#ambriola #pvc"
+			]
+		},
+		{
+			"src": "tiles/ambriola-4.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 05 · Sicurezza e design",
+			"slides": [
+				{
+					"src": "tiles/ambriola-4.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/ambriola-4.mp4"
+				}
+			],
+			"copy": [
+				"Sicurezza e design, nella stessa architettura.",
+				"Le porte blindate @mistershut_securitydoors integrano tecnologia, prestazioni ed estetica in una soluzione progettata per inserirsi con naturalezza nello spazio.",
+				"#ambriola #mistershut #porteblindate #design"
+			],
+			"kindLabel": "Reel"
+		},
+		{
+			"src": "tiles/ambriola-7-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 06 · Porte scorrevoli",
+			"slides": [
+				{
+					"src": "tiles/ambriola-7-1.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/ambriola-7-2.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/ambriola-7-3.webp",
+					"w": 1080,
+					"h": 1350
+				},
+				{
+					"src": "tiles/ambriola-7-4.webp",
+					"w": 1080,
+					"h": 1350
+				}
+			],
+			"copy": [
+				"Le porte scorrevoli @garofoligroup coniugano estetica e funzionalità, creando ambienti continui, luminosi e perfettamente armonizzati.",
+				"#ambriola #garofoli #portescorrevoli"
+			]
+		},
+		{
+			"src": "tiles/ambriola-6.webp",
+			"w": 720,
+			"h": 1280,
+			"alt": "Post 07 · La vetrata panoramica",
+			"slides": [
+				{
+					"src": "tiles/ambriola-6.webp",
+					"w": 720,
+					"h": 1280,
+					"video": "tiles/ambriola-6.mp4"
+				}
+			],
+			"copy": [
+				"La vetrata panoramica ridefinisce il modo di vivere gli spazi",
+				"Amplia la percezione.",
+				"Accoglie la luce.",
+				"Mette in dialogo interno ed esterno.",
+				"Un nuovo punto di vista per la tua casa.",
+				"#ambriola #vetratapanoramica"
+			],
+			"kindLabel": "Reel"
+		},
+		{
+			"src": "tiles/ambriola-8.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 08 · Tadao Ando, luce e ombra",
+			"copy": [
+				"Ogni progetto prende vita grazie al dialogo tra gli elementi che donano profondità agli ambienti, valorizzano le forme, le superfici e i dettagli.",
+				"#ambriola"
+			]
+		}
+	],
+	"stage": [
+		{
+			"sh": {
+				"src": "tiles/ambriola-2.webp",
+				"w": 1080,
+				"h": 1350,
+				"alt": "Post 02 · Equilibrio"
+			},
+			"fx": 50,
+			"fy": 50
+		},
+		{
+			"sh": {
+				"src": "tiles/ambriola-6.webp",
+				"w": 720,
+				"h": 1280,
+				"alt": "Post 07 · La vetrata panoramica"
+			},
+			"fx": 55,
+			"fy": 45
+		},
+		{
+			"sh": {
+				"src": "tiles/ambriola-3-1.webp",
+				"w": 1080,
+				"h": 1350,
+				"alt": "Post 04 · Il PVC, finiture che vivono di luce"
+			},
+			"fx": 50,
+			"fy": 55
+		}
+	],
+	"intro": [
+		"Progettazione di un feed ordinato e informativo, costruito per comunicare in modo chiaro servizi, competenze e identità aziendale.",
+		"Post, caroselli e reel su porte, finestre, vetrate e cantiere: molta luce, testi brevi e tanto spazio bianco, per un tono istituzionale ma non freddo."
+	],
+	"steps": [],
+	"closing": "Coerenza visiva, ritmo dei contenuti e semplicità grafica.",
+	"role": "Social design, gestione dei profili e materiale offline",
+	"solo": [
+		"Grafiche dei post",
+		"Gestione social e pubblicazione",
+		"Materiale offline"
+	],
+	"tm": [],
+	"wd": [
+		"Post, caroselli e reel con testi essenziali e molto spazio bianco, in un feed ordinato che alterna interni, dettagli di materiali e cantiere.",
+		"Pubblicazione e gestione dei contenuti sul profilo Instagram, con ritmo regolare e tono istituzionale.",
+		"Materiali offline coordinati al profilo."
+	],
+	"pv": {
+		"src": "tiles/ambriola-2.webp",
+		"w": 1080,
+		"h": 1350,
+		"alt": "Post 02 · Equilibrio"
+	},
+	"hs": [
+		{
+			"src": "tiles/ambriola-2.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 02 · Equilibrio"
+		},
+		{
+			"src": "tiles/ambriola-3-1.webp",
+			"w": 1080,
+			"h": 1350,
+			"alt": "Post 04 · Il PVC, finiture che vivono di luce"
+		}
+	]
+}

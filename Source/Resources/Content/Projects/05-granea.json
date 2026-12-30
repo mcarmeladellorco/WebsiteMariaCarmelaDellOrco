@@ -1,0 +1,152 @@
+{
+	"id": "granea",
+	"name": "Granea",
+	"cats": [
+		"brand"
+	],
+	"kind": "Branding",
+	"sector": "Struttura ricettiva",
+	"scope": [
+		"Brand identity"
+	],
+	"team": false,
+	"cover": {
+		"src": "img/granea.jpg",
+		"w": 1700,
+		"h": 1868,
+		"alt": "Logo a fiore, pattern di maioliche, targhetta da porta e biglietti del brand Granea"
+	},
+	"lead": "Un'identità elegante e senza tempo per una struttura che fa dell'accoglienza il suo carattere.",
+	"pc": "#6CC3CE",
+	"fg": "#0D3B42",
+	"palette": [
+		"#6CC3CE",
+		"#D4B084",
+		"#EDEBE6",
+		"#8A9498"
+	],
+	"shots": [
+		{
+			"src": "tiles/granea-1.webp",
+			"w": 1165,
+			"h": 1085,
+			"alt": "Logo di Granea a fiore con foglie azzurre e dorate"
+		},
+		{
+			"src": "tiles/granea-2.webp",
+			"w": 1024,
+			"h": 480,
+			"alt": "Logotipo Granea in grigio"
+		},
+		{
+			"src": "tiles/granea-3.webp",
+			"w": 1024,
+			"h": 480,
+			"alt": "Tre motivi ispirati alle maioliche in color sabbia"
+		},
+		{
+			"src": "tiles/granea-4.webp",
+			"w": 705,
+			"h": 1369,
+			"alt": "Targhetta da porta Granea in legno e turchese"
+		},
+		{
+			"src": "tiles/granea-5.webp",
+			"w": 706,
+			"h": 1369,
+			"alt": "Biglietti da visita Granea turchesi"
+		},
+		{
+			"src": "tiles/granea-6.webp",
+			"w": 707,
+			"h": 1369,
+			"alt": "Motivo a maiolica su federe azzurre"
+		}
+	],
+	"stage": [
+		{
+			"s": 0
+		},
+		{
+			"s": 3,
+			"fy": 40
+		},
+		{
+			"s": 2
+		}
+	],
+	"intro": [
+		"Granea è una struttura ricettiva legata al tema dell'abitare e dell'accoglienza. Il progetto di branding, sviluppato in team, ne racconta il luogo, la sua storia e i suoi elementi architettonici, con un'identità elegante e senza tempo.",
+		"Il logo sintetizza tradizione e contemporaneità, con riferimenti simbolici al grano, alla geometria e alle maioliche. Il sistema visivo è caldo, riconoscibile e facile da declinare su ogni applicazione."
+	],
+	"steps": [
+		{
+			"s": 0,
+			"t": "Il fiore",
+			"d": "Il simbolo nasce dalla sintesi tra tradizione e contemporaneità: un fiore stilizzato con foglie azzurre e dorate che rimanda al grano e alla geometria dei decori.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 1,
+			"t": "Il logotipo",
+			"d": "Un lettering elegante e disteso, in grigio, che affianca il simbolo con sobrietà e lascia spazio ai colori della palette.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 2,
+			"t": "Le maioliche",
+			"d": "Tre motivi geometrici color sabbia, ispirati alle maioliche, diventano il pattern del brand: il carattere architettonico del luogo entra nel sistema visivo.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "contain"
+		},
+		{
+			"s": 4,
+			"t": "Turchese e sabbia",
+			"d": "Una palette calda e riconoscibile: il turchese dà freschezza all'accoglienza, la sabbia richiama pietra e grano.",
+			"fx": 50,
+			"fy": 35,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 3,
+			"t": "La targhetta da porta",
+			"d": "Legno, turchese e un messaggio gentile: la prima applicazione che l'ospite incontra in camera, dove l'identità diventa gesto.",
+			"fx": 50,
+			"fy": 40,
+			"z": 1,
+			"fit": "cover"
+		},
+		{
+			"s": 5,
+			"t": "Tessuti e dettagli",
+			"d": "Il pattern a maiolica prosegue sulle federe: l'identità accompagna il brand in tutte le applicazioni, con continuità narrativa.",
+			"fx": 50,
+			"fy": 50,
+			"z": 1,
+			"fit": "cover"
+		}
+	],
+	"closing": "Un progetto che valorizza il concetto di spazio come esperienza da vivere.",
+	"role": "Identità visiva, logo e sito web",
+	"solo": [
+		"Sito web"
+	],
+	"tm": [
+		"Brand identity"
+	],
+	"wd": [
+		"Un fiore stilizzato come simbolo, un logotipo elegante in grigio, i motivi a maiolica come pattern e la palette turchese e sabbia; applicati su targhetta da porta e tessuti.",
+		"Il sito web della struttura, progettato e realizzato da noi in continuità con l'identità visiva."
+	],
+	"web": "https://granea.it/",
+	"ig": "granea_roomsforliving"
+}
