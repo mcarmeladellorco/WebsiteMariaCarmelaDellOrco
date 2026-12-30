@@ -29,3 +29,4 @@
 body[data-view=contact] .cta{display:none}
 body[data-view=contact] .contact{padding-top:22px;margin-top:0}
 body[data-view=contact] .ftr{margin-top:0;border-top:0;padding-top:0}
+.ftr .ver{opacity:.5;margin-left:.6em;font-size:inherit}

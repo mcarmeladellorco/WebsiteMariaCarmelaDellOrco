@@ -7,6 +7,7 @@ import about from "../Components/About.html?raw";
 import contact from "../Components/Contact.html?raw";
 import archive from "../Components/Archive.html?raw";
 import footer from "../Components/Footer.html?raw";
+import { version } from "../../../package.json";
 import { loadCareer, loadProjects, loadTranslations } from "../../Application/Content.js";
 import { PersonData, WebsiteData, pageMeta } from "../../Application/Seo.js";
 import { staticContentHtml } from "../../Application/StaticContent.js";
@@ -33,7 +34,7 @@ const translate = (html: string) => (language === "en" ? translateHtml(html, dic
 // The home view is visible in the template; every other page starts with it hidden, as the browser script would do.
 const homeView = view === "home" ? home : home.replace('<div class="view" id="v-home">', '<div class="view" id="v-home" hidden>');
 const shell = translate(
-	[preambleBody, header, '<main id="app" tabindex="-1">', homeView, about, contact, archive, "</main>", footer].join("\n"),
+	[preambleBody, header, '<main id="app" tabindex="-1">', homeView, about, contact, archive, "</main>", footer.replace("{{version}}", version)].join("\n"),
 );
 const career = language === "en" ? translateDeep(loadCareer(), dictionary) : loadCareer();
 const content = staticContentHtml(language, view, {
