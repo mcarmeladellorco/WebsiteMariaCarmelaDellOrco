@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.3
+
+### BugFix
+
+- The home card now says "5 ambiti", matching the services list.
+
 ## 2.3.2
 
 ### Features
