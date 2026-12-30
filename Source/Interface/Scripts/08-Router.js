@@ -71,7 +71,7 @@ function seo(r,p){
   document.title=t;
   mset('meta[name="description"]',d);
   mset('meta[property="og:title"]',t);mset('meta[property="og:description"]',d);
-  mset('meta[property="og:image"]',img);mset('meta[property="og:image:width"]',iw);mset('meta[property="og:image:height"]',ih);
+  mset('meta[property="og:image"]',img);mset('meta[property="og:image:width"]',iw);mset('meta[property="og:image:height"]',ih);mset('meta[property="og:image:alt"]',r.view==='proj'&&p?p.cover.alt:t);
   mset('meta[property="og:locale"]',T('it_IT','en_US'));
   mset('meta[name="twitter:title"]',t);mset('meta[name="twitter:description"]',d);mset('meta[name="twitter:image"]',img);
   $$('[data-seo][rel="canonical"],[data-seo][rel="alternate"],#ldDyn,meta[property="og:url"][data-seo]',document.head).forEach(function(e){e.remove()});
@@ -84,7 +84,8 @@ function seo(r,p){
   }
   var g=[],pg={'@type':r.view==='proj'?'CreativeWork':r.view==='about'?'AboutPage':r.view==='contact'?'ContactPage':r.view==='list'?'CollectionPage':'WebPage','name':t,'description':d,'inLanguage':LANG,'image':img};
   if(url)pg.url=url;
-  if(r.view==='proj'&&p){pg.genre=p.kind;pg.creator={'@type':'Person','name':NM};pg.about=p.sector;pg.keywords=p.scope.join(', ')}
+  if(SITE)pg.isPartOf={'@id':SITE+'/#website'};
+  if(r.view==='proj'&&p){pg.genre=p.kind;pg.creator=SITE?{'@id':SITE+'/#person'}:{'@type':'Person','name':NM};pg.about=p.sector;pg.keywords=p.scope.join(', ')}
   g.push(pg);
   if(r.view==='list'){g.push({'@type':'ItemList','itemListElement':P.filter(function(q){return !cat||q.cats.indexOf(cat.id)>-1}).map(function(q,i){var o={'@type':'ListItem','position':i+1,'name':q.name};if(SITE)o.url=SITE+toPath('progetto-'+q.id);return o})})}
   if(r.view!=='home'&&SITE){
