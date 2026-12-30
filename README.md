@@ -3,7 +3,7 @@
 Sito personale (portfolio) di Maria Carmela Dell'Orco, graphic & web designer a Bari.
 Sito statico bilingue (IT/EN), HTML + CSS + JavaScript senza dipendenze né build.
 
-**Online:** https://mcarmeladellorco.github.io/personal-website/
+**Online:** https://mcarmeladellorco.github.io/WebsiteMariaCarmelaDellOrco/
 
 ## Struttura
 
