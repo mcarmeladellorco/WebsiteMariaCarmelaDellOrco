@@ -23,10 +23,11 @@
   .hr nav{display:none}
   .menu-btn{display:block}
   .logo img{height:54px}
-  .sc{position:relative;top:auto;height:auto;grid-template-columns:1fr;margin-bottom:20px;transform:none!important}
+  .sc{top:calc(64px + var(--k)*14px);height:auto;max-height:calc(100svh - 84px - var(--k)*14px);grid-template-columns:1fr;margin-bottom:6vh}
   .sc-i{order:-1}
   .sc-i .comp{width:100%}
   .sc-m{justify-content:flex-start}
+  @media(max-height:600px){.sc-lead{display:none}}
   .nums-g{grid-template-columns:1fr;gap:0}
   .nm{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
   .nm .od{font-size:clamp(80px,25vw,120px);flex:none}
@@ -212,7 +213,7 @@ em,i{font-style:normal}
   .langb button{padding:9px 9px;font-size:11.5px}
   .themeb{width:36px;height:36px}
   .menu-btn{padding:9px 12px}
-  .logo{font-size:17px}
+  .logo img{height:42px}
 }
 a[target=_blank]{overflow-wrap:anywhere;max-width:100%}
 @media(min-width:701px) and (max-width:1000px) and (orientation:portrait){.hero-art{width:min(44vw,360px);right:calc(var(--pad) + 1vw);top:clamp(92px,9vh,124px)}}

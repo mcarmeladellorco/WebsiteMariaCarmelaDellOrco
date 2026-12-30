@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.3.0
+
+### Features
+
+- The header now shows the logo with the glasses instead of the teal dot and the name; the light version of the logo appears over dark backgrounds and in the dark theme.
+- The favicon is now the glasses of the logo, in gold on dark green, also as `favicon.ico`, a 32 px PNG and the Apple touch icon.
+- On the home page, the dash and the "Graphic & web designer" line above the title were removed.
+- On phones and tablets (up to 900 px), the project cards on the home page now pile up as they do on desktop: each card sticks at the top while the next one slides over it, instead of sitting one under the other.
+
+### BugFix
+
+- The circular badge next to the illustration on the home page now has a dot between UX/UI and Brand, like between the other words. The text of the badge that was already cut off ("Social") was removed and the letter spacing adjusted so the words fit the circle. The text is now centred in the black disc, which was slightly taller than wide.
+
+### Known issues
+
+- The tagline of the logo ("graphic & web designer") is very small at the size of the header.
+
 ## 2.2.0
 
 ### Features

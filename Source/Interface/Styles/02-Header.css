@@ -4,11 +4,9 @@
 #hdr.hide{transform:translateY(-110%)}
 .logo{display:block;line-height:0;transition:transform .5s var(--out)}
 .logo:hover{transform:rotate(-2deg) scale(1.03)}
-.logo img{height:70px;width:auto}
-.logo{display:inline-flex;align-items:center;gap:9px;line-height:1;font-family:var(--disp);font-weight:700;font-size:clamp(20px,1.7vw,24px);letter-spacing:-.015em;color:var(--fg);min-height:44px}
-.logo i{width:11px;height:11px;border-radius:50%;background:var(--acc);display:inline-block;transition:transform .45s cubic-bezier(.3,1.6,.4,1)}
-.logo:hover i{transform:scale(1.9)}
-#hdr.lgl .logo{color:#EBF1F2}
+.logo img{display:block;height:58px;width:auto}
+.logo .lg-l,#hdr.lgl .logo .lg-d{display:none}
+#hdr.lgl .logo .lg-l{display:block}
 .hr{display:flex;align-items:center;gap:6px}
 .hr nav{display:flex;gap:2px}
 .hr nav a,.menu-btn{padding:9px 14px;border-radius:999px;transition:background .3s,color .3s}

@@ -24,12 +24,10 @@ function loop(){
       heroEl.style.setProperty('--mx',gmx+'px');heroEl.style.setProperty('--my',gmy+'px');
       
     }
-    if(innerWidth>900){
-      for(var i=0;i<cards.length-1;i++){
-        var c=cards[i],n=cards[i+1],top=80+i*20,d=n.getBoundingClientRect().top-top,h=c.offsetHeight;
-        var k=clamp(1-d/h,0,1);
-        c.style.transform='scale('+(1-.05*k)+')';
-      }
+    for(var i=0;i<cards.length-1;i++){
+      var c=cards[i],n=cards[i+1],top=parseFloat(getComputedStyle(c).top)||80+i*20,d=n.getBoundingClientRect().top-top,h=c.offsetHeight;
+      var k=clamp(1-d/h,0,1);
+      c.style.transform='scale('+(1-.05*k)+')';
     }
     var sr=$('#st').getBoundingClientRect();
     var sp=clamp((vh*.82-sr.top)/(sr.height+vh*.25),0,1),lit=Math.round(sp*1.15*stWords.length);
