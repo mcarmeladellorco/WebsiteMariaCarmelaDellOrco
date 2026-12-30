@@ -7,11 +7,12 @@ import about from "../Components/About.html?raw";
 import contact from "../Components/Contact.html?raw";
 import archive from "../Components/Archive.html?raw";
 import footer from "../Components/Footer.html?raw";
-import { loadProjects, loadTranslations } from "../../Application/Content.js";
-import { fallbackHtml } from "../../Application/Fallback.js";
-import { PersonData, pageMeta } from "../../Application/Seo.js";
+import { version } from "../../../package.json";
+import { loadCareer, loadProjects, loadTranslations } from "../../Application/Content.js";
+import { PersonData, WebsiteData, pageMeta } from "../../Application/Seo.js";
+import { staticContentHtml } from "../../Application/StaticContent.js";
 import { Name, Site } from "../../Application/Site.js";
-import { translateHtml, translateProject } from "../../Application/Translate.js";
+import { translateDeep, translateHtml, translateProject } from "../../Application/Translate.js";
 
 interface Props {
 	language: "it" | "en";
@@ -29,9 +30,21 @@ const meta = pageMeta(language, view, { category, id, project, projects, diction
 
 // The first line of the preamble is the generic no-script note, replaced by the text of this page.
 const preambleBody = preamble.split("\n").slice(1).join("\n");
-let shell = [preambleBody, header, '<main id="app" tabindex="-1">', home, about, contact, archive, "</main>", footer].join("\n");
-if (language === "en") shell = translateHtml(shell, dictionary);
-const fallback = fallbackHtml(language, view, { category, project, projects });
+const translate = (html: string) => (language === "en" ? translateHtml(html, dictionary) : html);
+// The home view is visible in the template; every other page starts with it hidden, as the browser script would do.
+const homeView = view === "home" ? home : home.replace('<div class="view" id="v-home">', '<div class="view" id="v-home" hidden>');
+const shell = translate(
+	[preambleBody, header, '<main id="app" tabindex="-1">', homeView, about, contact, archive, "</main>", footer.replace("{{version}}", version)].join("\n"),
+);
+const career = language === "en" ? translateDeep(loadCareer(), dictionary) : loadCareer();
+const content = staticContentHtml(language, view, {
+	category,
+	project,
+	projects,
+	career,
+	dictionary,
+	sections: { home: translate(home), about: translate(about), contact: translate(contact) },
+});
 
 const fontPreload = "/fonts/archivo-latin-wdth-normal.woff2";
 const earlyScript =
@@ -65,17 +78,20 @@ const earlyScript =
 		<meta data-seo property="og:image" content={meta.image.url} />
 		<meta property="og:image:width" content={String(meta.image.w)} />
 		<meta property="og:image:height" content={String(meta.image.h)} />
+		<meta data-seo property="og:image:alt" content={meta.image.alt} />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta data-seo name="twitter:title" content={meta.title} />
 		<meta data-seo name="twitter:description" content={meta.description} />
 		<meta data-seo name="twitter:image" content={meta.image.url} />
 		<script type="application/ld+json" set:html={JSON.stringify(PersonData)} />
+		<script type="application/ld+json" set:html={JSON.stringify(WebsiteData)} />
 		<script id="ldDyn" data-seo type="application/ld+json" set:html={JSON.stringify(meta.graph)} />
 		<script is:inline set:html={earlyScript} />
 		<link rel="preload" href={fontPreload} as="font" type="font/woff2" crossorigin />
 	</head>
 	<body>
-		<noscript set:html={fallback} />
+		<div id="static-content" class="static-content" set:html={content} />
+		<script is:inline>document.getElementById("static-content").setAttribute("inert", "");</script>
 		<Fragment set:html={shell} />
 		<script>
 			import "virtual:mcdo-application";

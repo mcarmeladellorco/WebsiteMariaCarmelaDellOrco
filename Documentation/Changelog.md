@@ -1,10 +1,55 @@
 # Changelog
 
+## 2.2.0
+
+### Features
+
+- Added Google Analytics 4 to see where visits come from and which pages are viewed. It stays off until the visitor accepts: before that, nothing is loaded from Google and no cookie is set.
+- A small banner asks for the choice with one short line and two equal buttons, Decline and Accept, in Italian and English. The choice is remembered for six months.
+- A cookie icon in the footer reopens the choice at any time; declining after accepting stops the measurement and removes the Google cookies.
+- Every page change inside the site, including the back button, is counted as one page view with its own address and title. Google advertising features are not used.
+- The privacy notice now describes the analytics, the cookies and the retention.
+
+### Resources
+
+- The measurement ID lives in `Source/Application/Site.js`, and `npm run check:build` now verifies that no built page loads Google before consent.
+
+### Known issues
+
+- In Google Analytics, the enhanced measurement option "Page changes based on browser history events" must be switched off, otherwise every page change is counted twice.
+- Legal data for the privacy notice (VAT number or address of the data controller) is still to be added.
+
+## 2.1.0
+
+### Features
+
+- The text of every page and its links are now written in the HTML itself, so search engines and readers without JavaScript see the real content, with the right main heading and working links between pages. The interface looks and behaves as before.
+- Added `llms.txt`, a short English summary of the site, its pages and projects, for AI assistants and search tools.
+- The sitemap now gives the last modification date of every page.
+- The structured data describes the person and the website as linked items, and every page and project points to them; social previews now carry a description of the image.
+- Project pages now live under the work list: `/lavori/<id>/` in Italian and `/en/work/<id>/` in English, instead of `/progetti/<id>/` and `/en/projects/<id>/`.
+- The footer shows the version of the site.
+
+### Resources
+
+- Recompressed the 65 project images where it saves at least a fifth of the size without a visible change, and optimised the PNG illustrations without losing any pixel; the videos were already efficient and are untouched.
+- Added the versioned changelog structure and the release rule to `AGENTS.md`.
+
+### BugFix
+
+- The first main heading in the HTML of every page is now the heading of that page instead of the home one, and the menu links are real addresses instead of `#`.
+
+### Known issues
+
+- The old `/progetti/...` addresses are no longer available and do not redirect.
+- Some project titles are still identical in Italian and English, and the Builda title is long for search results.
+- Legal data for the privacy page and the results lines of some projects are still to be added.
+
 ## 2.0.0
 
 ### Features
 
-- The site is now built with Astro: every page has its own real address, in Italian and in English (for example `/lavori/pluma/` and `/en/work/pluma/`), instead of a single page with addresses after a `#`.
+- The site is now built with Astro: every page has its own real address, in Italian and in English (for example `/progetti/pluma/` and `/en/projects/pluma/`), instead of a single page with addresses after a `#`.
 - Each page has its own title, description, canonical link, language alternates, Open Graph tags and structured data in the HTML itself, so search engines read them without running scripts.
 - Added a sitemap with the language alternates of every page, a 404 page, and a text version of every page for readers without JavaScript.
 - Navigation, language switch, animations and layout are unchanged.

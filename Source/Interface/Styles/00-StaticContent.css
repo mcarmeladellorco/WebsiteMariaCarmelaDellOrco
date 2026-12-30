@@ -1,0 +1,6 @@
+/* Text of the page written in the source for readers and crawlers without scripts; hidden once the interactive page runs. */
+.static-content{max-width:880px;margin:0 auto;padding:96px 24px 48px;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.static-content h1,.static-content h2,.static-content h3{line-height:1.2}
+.static-content ul{padding-left:20px}
+html.js .static-content{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html:not(.js) #app{display:none}

@@ -29,14 +29,15 @@ for (const language of ["it", "en"]) {
 			[/hreflang="x-default"/, "hreflang x-default"],
 			[/property="og:image"/, "og:image"],
 			[/id="ldDyn"[^>]*type="application\/ld\+json"/, "structured data"],
-			[/<noscript>.*<h1>/s, "text without JavaScript"],
+			[/id="static-content"[^>]*>.*?<h1>/s, "text without JavaScript"],
 		];
 		for (const [pattern, label] of required) if (!pattern.test(html)) failures.push(`${path}: ${label} missing`);
 		if (/(src|href)="(img|tiles|fonts)\//.test(html)) failures.push(`${path}: relative asset path`);
+		if (/googletagmanager|google-analytics/i.test(html)) failures.push(`${path}: loads Google before consent`);
 	}
 }
 
-for (const file of ["404.html", "sitemap.xml", "robots.txt", "CNAME", ".nojekyll", "favicon.svg"]) {
+for (const file of ["404.html", "sitemap.xml", "llms.txt", "robots.txt", "CNAME", ".nojekyll", "favicon.svg"]) {
 	if (!existsSync(join(output, file))) failures.push(`${file}: missing from the build`);
 }
 

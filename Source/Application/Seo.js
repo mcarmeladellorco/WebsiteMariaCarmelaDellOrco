@@ -6,6 +6,9 @@ function cut(text, length) {
 }
 
 /** Page key used by the client router for a page description. */
+export const PersonId = Site + "/#person";
+export const WebsiteId = Site + "/#website";
+
 export function keyOf(view, { category, id } = {}) {
 	if (view === "project") return "progetto-" + id;
 	if (view === "list") return category ? "lavori-" + category : "lavori";
@@ -24,7 +27,7 @@ export function pageMeta(language, view, { category, id, project, projects, dict
 	const found = category ? Categories.find((item) => item.id === category) : null;
 	const cat = found ? { ...found, short: language === "en" && dictionary[found.short] ? dictionary[found.short] : found.short } : null;
 	let title, description;
-	let image = { src: "/img/og.png", w: 1200, h: 630 };
+	let image = { src: "/img/og.png", w: 1200, h: 630, alt: "" };
 
 	if (view === "about") {
 		title = T(`Chi sono — ${Name}, graphic designer a Bari`, `About me — ${Name}, graphic designer in Bari`);
@@ -53,7 +56,7 @@ export function pageMeta(language, view, { category, id, project, projects, dict
 	} else if (view === "project") {
 		title = `${project.name}: ${project.kind} — ${Name}`;
 		description = cut(`${project.name} — ${project.kind}. ${project.lead}`, 158);
-		image = { src: project.cover.src, w: project.cover.w, h: project.cover.h };
+		image = { src: project.cover.src, w: project.cover.w, h: project.cover.h, alt: project.cover.alt };
 	} else {
 		title = T(`${Name} — Graphic & Web Designer a Bari`, `${Name} — Graphic & Web Designer in Bari`);
 		description = T(
@@ -70,10 +73,11 @@ export function pageMeta(language, view, { category, id, project, projects, dict
 		inLanguage: language,
 		image: Site + image.src,
 		url,
+		isPartOf: { "@id": WebsiteId },
 	};
 	if (view === "project") {
 		page.genre = project.kind;
-		page.creator = { "@type": "Person", name: Name };
+		page.creator = { "@id": PersonId };
 		page.about = project.sector;
 		page.keywords = project.scope.join(", ");
 	}
@@ -106,7 +110,7 @@ export function pageMeta(language, view, { category, id, project, projects, dict
 	return {
 		title,
 		description,
-		image: { ...image, url: Site + image.src },
+		image: { ...image, url: Site + image.src, alt: image.alt || title },
 		url,
 		locale: T("it_IT", "en_US"),
 		alternates: { it: Site + pathOf(key, "it"), en: Site + pathOf(key, "en") },
@@ -118,10 +122,24 @@ export function pageMeta(language, view, { category, id, project, projects, dict
 export const PersonData = {
 	"@context": "https://schema.org",
 	"@type": "Person",
+	"@id": PersonId,
+	url: Site + "/",
 	name: Name,
 	jobTitle: "Graphic & Web Designer",
 	address: { "@type": "PostalAddress", addressLocality: "Bari", addressRegion: "Puglia", addressCountry: "IT" },
 	email: "mailto:mcarmeladesign@gmail.com",
 	sameAs: ["https://www.instagram.com/mariacarmeladellorco/", "https://www.linkedin.com/in/mariacarmeladellorco/"],
 	knowsAbout: ["Brand identity", "Packaging design", "UX/UI design", "Web design", "Social media design"],
+};
+
+/** The website itself, available in Italian and English, published by the person above. */
+export const WebsiteData = {
+	"@context": "https://schema.org",
+	"@type": "WebSite",
+	"@id": WebsiteId,
+	url: Site + "/",
+	name: Name,
+	inLanguage: ["it", "en"],
+	author: { "@id": PersonId },
+	publisher: { "@id": PersonId },
 };

@@ -37,3 +37,8 @@ export function loadTranslations() {
 export function loadSmallTiles() {
 	return absoluteAssets(readJson(join(ContentDirectory, "SmallTiles.json")));
 }
+
+/** Work experience and fields of expertise shown on the home and about pages. */
+export function loadCareer() {
+	return readJson(join(ContentDirectory, "Career.json"));
+}

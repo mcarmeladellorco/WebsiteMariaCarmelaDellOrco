@@ -71,7 +71,7 @@ function seo(r,p){
   document.title=t;
   mset('meta[name="description"]',d);
   mset('meta[property="og:title"]',t);mset('meta[property="og:description"]',d);
-  mset('meta[property="og:image"]',img);mset('meta[property="og:image:width"]',iw);mset('meta[property="og:image:height"]',ih);
+  mset('meta[property="og:image"]',img);mset('meta[property="og:image:width"]',iw);mset('meta[property="og:image:height"]',ih);mset('meta[property="og:image:alt"]',r.view==='proj'&&p?p.cover.alt:t);
   mset('meta[property="og:locale"]',T('it_IT','en_US'));
   mset('meta[name="twitter:title"]',t);mset('meta[name="twitter:description"]',d);mset('meta[name="twitter:image"]',img);
   $$('[data-seo][rel="canonical"],[data-seo][rel="alternate"],#ldDyn,meta[property="og:url"][data-seo]',document.head).forEach(function(e){e.remove()});
@@ -84,7 +84,8 @@ function seo(r,p){
   }
   var g=[],pg={'@type':r.view==='proj'?'CreativeWork':r.view==='about'?'AboutPage':r.view==='contact'?'ContactPage':r.view==='list'?'CollectionPage':'WebPage','name':t,'description':d,'inLanguage':LANG,'image':img};
   if(url)pg.url=url;
-  if(r.view==='proj'&&p){pg.genre=p.kind;pg.creator={'@type':'Person','name':NM};pg.about=p.sector;pg.keywords=p.scope.join(', ')}
+  if(SITE)pg.isPartOf={'@id':SITE+'/#website'};
+  if(r.view==='proj'&&p){pg.genre=p.kind;pg.creator=SITE?{'@id':SITE+'/#person'}:{'@type':'Person','name':NM};pg.about=p.sector;pg.keywords=p.scope.join(', ')}
   g.push(pg);
   if(r.view==='list'){g.push({'@type':'ItemList','itemListElement':P.filter(function(q){return !cat||q.cats.indexOf(cat.id)>-1}).map(function(q,i){var o={'@type':'ListItem','position':i+1,'name':q.name};if(SITE)o.url=SITE+toPath('progetto-'+q.id);return o})})}
   if(r.view!=='home'&&SITE){
@@ -110,7 +111,7 @@ function show(r){
     v.innerHTML=renderProject(p);trDom(v);v.hidden=false;curId=p.id;stepAct=-1;G=null;splitTitles(v);fillify(v);rollify(v);
     title=p.name+" — Maria Carmela Dell'Orco";
   }
-  cur=r.view;curKey=r.key;document.title=title;seo(r,r.view==='proj'?byId[r.id]:null);pathify(document.body);
+  cur=r.view;curKey=r.key;document.title=title;seo(r,r.view==='proj'?byId[r.id]:null);trackPage();pathify(document.body);
   var hm={home:'#home',list:'#lavori',about:'#chi-sono',contact:'#contatti'};
   $$('.hr nav a').forEach(function(a){if(hm[r.view]&&(a.dataset.h||a.getAttribute('href'))===hm[r.view])a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   rollify($('#v-'+(r.view==='proj'?'proj':r.view)));
@@ -141,7 +142,7 @@ function go(r,first){
   }
   if(first){show(r);enter();return}
   if(r.key===curKey){if(r.view==='home')window.scrollTo({top:0,behavior:RM?'auto':'smooth'});return}
-  if(r.view==='list'&&cur==='list'){curKey=r.key;applyFilter(r.cat,true);return}
+  if(r.view==='list'&&cur==='list'){curKey=r.key;applyFilter(r.cat,true);trackPage();return}
   transition(r);
 }
 function onRoute(first){
