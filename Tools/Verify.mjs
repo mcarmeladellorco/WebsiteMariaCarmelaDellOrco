@@ -37,7 +37,7 @@ for (const language of ["it", "en"]) {
 	}
 }
 
-for (const file of ["404.html", "sitemap.xml", "llms.txt", "robots.txt", "CNAME", ".nojekyll", "favicon.svg"]) {
+for (const file of ["404.html", "sitemap.xml", "llms.txt", "robots.txt", "CNAME", ".nojekyll", "favicon.svg", "favicon.ico", "favicon-32.png"]) {
 	if (!existsSync(join(output, file))) failures.push(`${file}: missing from the build`);
 }
 
