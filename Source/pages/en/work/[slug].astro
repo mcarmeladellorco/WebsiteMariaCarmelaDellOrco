@@ -1,0 +1,19 @@
+---
+import Page from "../../../Interface/Layouts/Page.astro";
+import { loadProjects } from "../../../Application/Content.js";
+import { Categories, allPages } from "../../../Application/Site.js";
+
+// One level below /en/work/: either a category or a project.
+export function getStaticPaths() {
+	const projects = loadProjects();
+	allPages(projects);
+	return [
+		...Categories.map((category) => ({ params: { slug: category.id }, props: { category: category.id } })),
+		...projects.map((project) => ({ params: { slug: project.id }, props: { id: project.id } })),
+	];
+}
+
+const { category, id } = Astro.props;
+---
+
+{id ? <Page language="en" view="project" id={id} /> : <Page language="en" view="list" category={category} />}

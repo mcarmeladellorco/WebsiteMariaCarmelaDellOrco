@@ -8,8 +8,8 @@ export const Categories = [
 ];
 
 const Slugs = {
-	it: { about: "chi-sono", list: "lavori", contact: "contatti", project: "progetti" },
-	en: { about: "about", list: "work", contact: "contact", project: "projects" },
+	it: { about: "chi-sono", list: "lavori", contact: "contatti" },
+	en: { about: "about", list: "work", contact: "contact" },
 };
 
 /**
@@ -25,12 +25,16 @@ export function pathOf(key, language = "it") {
 	if (key === "contatti") return `${prefix}/${slug.contact}/`;
 	if (key === "lavori") return `${prefix}/${slug.list}/`;
 	if ((match = key.match(/^lavori-([a-z]+)$/))) return `${prefix}/${slug.list}/${match[1]}/`;
-	if ((match = key.match(/^progetto-([a-z0-9-]+)$/))) return `${prefix}/${slug.project}/${match[1]}/`;
+	if ((match = key.match(/^progetto-([a-z0-9-]+)$/))) return `${prefix}/${slug.list}/${match[1]}/`;
 	return prefix + "/";
 }
 
 /** Every page of the site, once per language. */
 export function allPages(projects) {
+	// Projects and categories share the /lavori/ level, so an id must never equal a category.
+	for (const project of projects) {
+		if (Categories.some((category) => category.id === project.id)) throw new Error(`Project id "${project.id}" clashes with a category`);
+	}
 	const keys = ["home", "chi-sono", "contatti", "lavori"];
 	for (const category of Categories) keys.push("lavori-" + category.id);
 	for (const project of projects) keys.push("progetto-" + project.id);

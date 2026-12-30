@@ -4,7 +4,7 @@
 
 ### Features
 
-- The site is now built with Astro: every page has its own real address, in Italian and in English (for example `/progetti/pluma/` and `/en/projects/pluma/`), instead of a single page with addresses after a `#`.
+- The site is now built with Astro: every page has its own real address, in Italian and in English (for example `/lavori/pluma/` and `/en/work/pluma/`), instead of a single page with addresses after a `#`.
 - Each page has its own title, description, canonical link, language alternates, Open Graph tags and structured data in the HTML itself, so search engines read them without running scripts.
 - Added a sitemap with the language alternates of every page, a 404 page, and a text version of every page for readers without JavaScript.
 - Navigation, language switch, animations and layout are unchanged.
