@@ -11,7 +11,7 @@ Personal portfolio website of Maria Carmela Dell'Orco, published at https://mari
 - `CNAME` lives in `Source/Resources/Public`; it must stay there so that every build keeps the custom domain.
 - Preserve published history unless the user explicitly requests otherwise. After release work, return the local checkout to `Develop`.
 - Use npm and the committed `package-lock.json` for dependency installation (`npm ci`).
-- Before a release, set `version` in `package.json` on `Develop` and describe the release in `Documentation/Changelog.md`. The version is shown in the site footer.
+- Before a release, set `version` in `package.json` on `Develop` and describe the release in `Documentation/Changelog.md`.
 
 ## Working rules
 

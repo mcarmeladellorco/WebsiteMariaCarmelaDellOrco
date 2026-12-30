@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.2
+
+### Features
+
+- Rewritten the introductory text of the About page, in Italian and English, and removed the years of experience from the visible text of the home and About pages.
+- The version number is no longer shown in the site footer.
+
 ## 2.3.1
 
 ### Features
