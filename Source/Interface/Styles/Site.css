@@ -1,3 +1,4 @@
+@import './00-StaticContent.css';
 @import './01-Base.css';
 @import './02-Header.css';
 @import './03-Loader.css';

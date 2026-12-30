@@ -58,3 +58,13 @@ export function translateHtml(html, dictionary) {
 	walk(root);
 	return root.toString();
 }
+
+/** English copy of any structure of text, translating every string that has an entry in the dictionary. */
+export function translateDeep(value, dictionary) {
+	if (typeof value === "string") return Object.prototype.hasOwnProperty.call(dictionary, value) ? dictionary[value] : value;
+	if (Array.isArray(value)) return value.map((item) => translateDeep(item, dictionary));
+	if (value && typeof value === "object") {
+		return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, translateDeep(item, dictionary)]));
+	}
+	return value;
+}

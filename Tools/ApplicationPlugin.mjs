@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { loadProjects, loadSmallTiles, loadTranslations } from "../Source/Application/Content.js";
+import { loadCareer, loadProjects, loadSmallTiles, loadTranslations } from "../Source/Application/Content.js";
 
 const VirtualId = "virtual:mcdo-application";
 const ResolvedId = "\0" + VirtualId;
@@ -23,7 +23,8 @@ export function applicationPlugin() {
 			const globals =
 				`window.PROJECTS=${JSON.stringify(loadProjects())};\n` +
 				`window.I18N=${JSON.stringify(loadTranslations())};\n` +
-				`window.SMALL=${JSON.stringify(loadSmallTiles())};\n`;
+				`window.SMALL=${JSON.stringify(loadSmallTiles())};\n` +
+				`window.CAREER=${JSON.stringify(loadCareer())};\n`;
 			const body = parts.map((name) => readFileSync(join(ScriptsDirectory, name), "utf8")).join("");
 			return globals + "(function(){\n" + body + "\n})();\n";
 		},
